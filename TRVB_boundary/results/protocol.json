@@ -1,0 +1,48 @@
+{
+  "name": "TRVB boundary fixed-controller follow-up",
+  "seed": 2026120401,
+  "T": 40,
+  "dt": 0.1,
+  "policies": [
+    "PROJECTION",
+    "RC",
+    "ORIGINAL"
+  ],
+  "profiles": [
+    "zero",
+    "switch"
+  ],
+  "primary": "12 material boundary states; all 6 subthreshold boundary states as controls; retain failures",
+  "disturbance": "zero; 0.8 times design generator coordinates, five-step sign blocks per state; same w for every policy",
+  "intervention": "RC first action then projection for material states; same w",
+  "score": "realized quadratic cost with terminal P; horizons 1,10,20,40; no forecast score; distinguish g and disturbance cross term",
+  "material_effect_rel": 0.001,
+  "material_static_H": 0.001,
+  "physical_tolerance": 2e-06,
+  "gap_tolerance": 1e-05,
+  "solver": "archived rc.Policy: ProxQP then OSQP; projection HiGHS then HiGHS-IPM; no control change; no fallback action",
+  "gate": ">=5% reduction in mean cost, <=5% mean RMS increase, <=10% individual deterioration, all pairs complete; descriptive only",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "scipy": "1.17.0",
+    "casadi": "3.7.2",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "hashes": {
+    "rc_complete.py": "dbe2408861f38c0a9bd5b365df492cf7336e44bc5c54795c514e71a160d5fde1",
+    "run_g.py": "950e49257c7aac8d2adabd2a4264db9e94b9e755a46a73fc7af52248dcf45f57",
+    "run_r2.py": "edb0e4c2ef57acf9c239b9908d5d3482e9d1f336c4c7f463adf44766b5b18938",
+    "run_r3.py": "dded02fea43c4b4e2855c4a9ab28f6a65ebecbb5f780cb6674b9c9941926f10f",
+    "vendor/CG01D/code/block_mpc.py": "22770533e2b235649406521d0604d4886d3df09bcce452c3490a6e8e8ba09ede",
+    "inputs/physical_weights.npz": "90f341f621cbb64da74dc0926ae115c404249434839deb7e162fd40acf580ea1",
+    "r2_results/references/0300000/RR/product.npz": "13429455e106b98b0cf7af5ca0fca7ac8519c7460b0ce64bb240faf1191b716f",
+    "r2_results/references/0500000/RR/product.npz": "d8ec1e3b83a528f26ce753f6fe3dc4e384f2d1938372a4eb268ae520a86420fd",
+    "r2_results/references/0750000/RR/product.npz": "f705bcfac8a897008df86bdda0883fd3ab17d96fe3142821dabb4f8d5a7b9d9b"
+  },
+  "AB_hashes": {
+    "protocol.json": "d134e8cc76b4d15fd90eeb7e4fb6c8996e3a9332b769bf335188cae97d8e3a53",
+    "rows.json": "07a09d3c8f50a944705544e3fe691bcac96c03ea7b9adc40c8d650a720791532"
+  },
+  "runner_sha": "10b2d2d666596392f2fea63fd2dfc8579aee1680eb089f049a2f445c6822e514"
+}
