@@ -1,0 +1,21 @@
+{
+  "status": "AVAILABLE",
+  "rho": 0.3,
+  "blocks": [
+    {
+      "axis": "X",
+      "status": "PASS",
+      "exact_original": true
+    },
+    {
+      "axis": "Y",
+      "status": "PASS",
+      "exact_original": true
+    },
+    {
+      "axis": "Z",
+      "status": "PASS",
+      "exact_original": true
+    }
+  ]
+}
