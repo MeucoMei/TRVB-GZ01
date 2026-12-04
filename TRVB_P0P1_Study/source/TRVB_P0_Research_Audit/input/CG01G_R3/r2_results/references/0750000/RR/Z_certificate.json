@@ -1,0 +1,96 @@
+{
+  "format": "cg01c-exact-operating-reference-v1",
+  "scope": "Literal stored physical reference at fixed operating W; robust invariance and strict origin inclusion, no stability or flight claim.",
+  "disturbance_semantics": "The supplied w already contains the common operating scale; metadata disturbance_scale is not multiplied again.",
+  "status": "PASS",
+  "certifies_original_float_reference": true,
+  "requires_controller_reference_replacement": false,
+  "original_reference_sha256": "45e2a8c2c0b214968fb530f66d2f5d917f5cd688505541be366ceaae3172902f",
+  "original_y_exact": [
+    [
+      "394642631242395",
+      "4503599627370496"
+    ],
+    [
+      "4445133024953141",
+      "72057594037927936"
+    ],
+    [
+      "394642631242395",
+      "4503599627370496"
+    ],
+    [
+      "4445133024953141",
+      "72057594037927936"
+    ]
+  ],
+  "original_vertex_inputs_exact": [
+    [
+      [
+        "-7422836022278115",
+        "2251799813685248"
+      ]
+    ],
+    [
+      [
+        "-3535589261518467",
+        "2251799813685248"
+      ]
+    ],
+    [
+      [
+        "441948657689639",
+        "281474976710656"
+      ]
+    ],
+    [
+      [
+        "7422836022280453",
+        "2251799813685248"
+      ]
+    ]
+  ],
+  "direct_vertex_replay": {
+    "all_exact_inequalities_pass": true,
+    "vertices_checked": 4,
+    "active_face_identities_exact": 8,
+    "inequality_counts": {
+      "configuration": 16,
+      "state": 16,
+      "input": 8,
+      "propagation": 16
+    },
+    "inequalities_checked": 56,
+    "maximum_residual_by_kind_exact": {
+      "configuration": [
+        "0",
+        "1"
+      ],
+      "state": [
+        "-1339833563114399131195128527855",
+        "807327147266503761780836104763"
+      ],
+      "input": [
+        "-12482579429639187",
+        "2251799813685248"
+      ],
+      "propagation": [
+        "-14209921993229371127428670838291367443885394388695186212551124280519660355",
+        "953367237654079243524592829493175279096765578284682073670968018174756500122107904"
+      ]
+    },
+    "maximum_residual_by_kind": {
+      "configuration": 0.0,
+      "state": -1.6595918614292695,
+      "input": -5.543378835799111,
+      "propagation": -1.490498249991816e-08
+    },
+    "origin_strictly_inside": true,
+    "full_dimensional_reference": true,
+    "disturbance_full_rank_exact": true,
+    "first_violations": [],
+    "vertices_sha256": "0f0ac275ffc2eb3658261cf6b4231d4510eb469136cb45d1f93aae2c2e1e5c55"
+  },
+  "repair_attempts": [],
+  "certifier_sha256": "bb4a4ba621757de0bc05efd30acda0e5c5fdcb1f8743b24cfbec8e81e69ae849"
+}
