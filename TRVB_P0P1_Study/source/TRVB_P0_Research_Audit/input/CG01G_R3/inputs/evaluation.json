@@ -1,0 +1,1004 @@
+{
+  "kind": "CG01E_FIXED_CANDIDATE_COHORT",
+  "candidate_id": "54cbd14709530aa2709d",
+  "theta": [
+    0.0,
+    0.0
+  ],
+  "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+  "folder": "results/baseline/train",
+  "episode_rows": [
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 51.49119792449541,
+      "position_rms": 0.7393508786217735,
+      "observed_position_rms": 0.7393508786217735,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 1.5538564358819063e-09,
+      "first_planned_objective": 65.6399313526535,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.7612967879940697,
+        "median": 0.012430380000296282,
+        "p95": 0.01605061924929032,
+        "p99": 0.01863150997996853,
+        "maximum": 0.02064274800068233,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_0__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "e522f93aa6ea0ab5046b9cb3ed10bf2933f582de52ea206cdea69562321ae5f3",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_0__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:06.783913+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_0__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 48.34261240064046,
+      "position_rms": 0.7091375639127524,
+      "observed_position_rms": 0.7091375639127524,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 4.5532737857900685e-09,
+      "first_planned_objective": 65.6399313526535,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.762301849994401,
+        "median": 0.012636704497708706,
+        "p95": 0.01639979669762397,
+        "p99": 0.01693397501174331,
+        "maximum": 0.017208007000590442,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_0__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "6bf4b087c4f90a2e719d5cce0c2252de6fcac3515cc564593b4c7b6f437416ec",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_0__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:07.570434+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_0__five_step_Rademacher/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 97.37794971275349,
+      "position_rms": 1.1231324823501003,
+      "observed_position_rms": 1.1231324823501003,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 6.617643964063058e-09,
+      "first_planned_objective": 109.87572098451865,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.7792861450034252,
+        "median": 0.012952972001585294,
+        "p95": 0.016761968599348618,
+        "p99": 0.01941268245886021,
+        "maximum": 0.020340224997198675,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_1__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "503a13c5a86a9ea100e0b6d2d28377f08556a96a9d0bf8346ca5d268a3ed0393",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_1__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:08.373358+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_1__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 107.1541112875374,
+      "position_rms": 1.1834801623951374,
+      "observed_position_rms": 1.1834801623951374,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 9.576634544400386e-09,
+      "first_planned_objective": 109.87572098451865,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.7566857480014733,
+        "median": 0.012237864999406156,
+        "p95": 0.015742418047375396,
+        "p99": 0.017013237969040345,
+        "maximum": 0.01745698699960485,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_1__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "59bee033ab5aa011b55a8a791edc214c616fe2bc6008aeb9446a50787c42f042",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_1__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:09.153645+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_1__five_step_Rademacher/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 65.32103582688664,
+      "position_rms": 0.8839502305721907,
+      "observed_position_rms": 0.8839502305721907,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 1.7634524153431475e-09,
+      "first_planned_objective": 78.32130333589679,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.7442602939954668,
+        "median": 0.012408954498823732,
+        "p95": 0.014680509949721454,
+        "p99": 0.01572948937024193,
+        "maximum": 0.01690132200019434,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_2__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "89054647c9ffbb24dbe571d0e6ed434076ec8f21703d8f8ccabbf68fe635edb3",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_2__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:09.924427+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_2__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 73.53824047775353,
+      "position_rms": 0.9477849619483982,
+      "observed_position_rms": 0.9477849619483982,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 2.4996821869349706e-09,
+      "first_planned_objective": 78.32130333589679,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.7612909349918482,
+        "median": 0.012519665999207064,
+        "p95": 0.015391165847358933,
+        "p99": 0.017462640241719774,
+        "maximum": 0.018612765001307707,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_2__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "f6eff84b341f0b236e690830b849867d7bd4006d3554c449929cddb7b4e82da8",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_2__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:10.709794+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_2__five_step_Rademacher/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 72.10696280840942,
+      "position_rms": 0.9622235397205101,
+      "observed_position_rms": 0.9622235397205101,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 1.916847985894421e-09,
+      "first_planned_objective": 85.75484152220562,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.7620280379742326,
+        "median": 0.012438171499525197,
+        "p95": 0.01553870249990723,
+        "p99": 0.018293555237505643,
+        "maximum": 0.018480445996829076,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_3__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "13ba97db4ef0ce3f7198acdd12e482020761785443550f13c73a851b97bdfc3f",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_3__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:11.500666+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_3__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 79.04052824576327,
+      "position_rms": 1.0072927234802203,
+      "observed_position_rms": 1.0072927234802203,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 1.7685053421701014e-09,
+      "first_planned_objective": 85.75484152220562,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.7422755990046426,
+        "median": 0.011782251498516416,
+        "p95": 0.015267424001649477,
+        "p99": 0.019842043679891504,
+        "maximum": 0.019844254999043187,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0200000__direction_3__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "4525a6e68b827b3148319c577580d21dd0951abad7cccd19112a960bd83f43c0",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0200000/reference.npz",
+      "reference_sha256": "b398a13fcdd68bbae4b9101270236870b7cc91ac72b0279bdfc53a0b35132055",
+      "task_id": "common__rho_0200000__direction_3__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.2,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:12.264645+00:00",
+      "summary_path": "results/baseline/train/common__rho_0200000__direction_3__five_step_Rademacher/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 14.97751229445015,
+      "position_rms": 0.36111305236849717,
+      "observed_position_rms": 0.36111305236849717,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 3.7737502012191726e-10,
+      "first_planned_objective": 52.00218720220088,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.584749349996855,
+        "median": 0.009810328001549351,
+        "p95": 0.011116650051189935,
+        "p99": 0.011580976929144525,
+        "maximum": 0.011689757000567624,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_0__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "4ce80281dd1fcfc6fbca3012d43fe80f19fcb647671e1784dc1038b4b5d22692",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_0__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:12.910911+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_0__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 14.771016726508892,
+      "position_rms": 0.36110624532701735,
+      "observed_position_rms": 0.36110624532701735,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 3.833788321527809e-10,
+      "first_planned_objective": 52.00218720220088,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.5946770409900637,
+        "median": 0.009594935998393339,
+        "p95": 0.01257962214949657,
+        "p99": 0.013939192140242081,
+        "maximum": 0.014493705999484519,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_0__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "6e244dd59c5e27acb8cee0108735e946dd542d9dd45745cb162ce208fd91c1d5",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_0__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:13.527685+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_0__five_step_Rademacher/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 25.364388521763548,
+      "position_rms": 0.5377298654824093,
+      "observed_position_rms": 0.5377298654824093,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 3.8240003177869575e-10,
+      "first_planned_objective": 57.93742340110676,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.5899909400068282,
+        "median": 0.009686348999821348,
+        "p95": 0.011732236549323715,
+        "p99": 0.0126642617789912,
+        "maximum": 0.013321319998794934,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_1__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "2b45ae4e5ebaef161d1346ed4a24e153dbc10a6c36400705c3cb18754bac78dc",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_1__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:14.139996+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_1__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 32.68884194019763,
+      "position_rms": 0.61528339616107,
+      "observed_position_rms": 0.61528339616107,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 2.8541440044715927e-12
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 3.897182576650948e-10,
+      "first_planned_objective": 57.93742340110676,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.5726920110028004,
+        "median": 0.009384648499690229,
+        "p95": 0.011084494451642966,
+        "p99": 0.012312097769245155,
+        "maximum": 0.012566208999487571,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_1__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "a52375b47c24ebaecf770781bb1306a5a1c6205c5481e5d3cc1f54229b28f3c0",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_1__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:14.736509+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_1__five_step_Rademacher/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 16.71909240017578,
+      "position_rms": 0.41169448046822477,
+      "observed_position_rms": 0.41169448046822477,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 3.831433260936823e-10,
+      "first_planned_objective": 52.53412211901086,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.5886672970191285,
+        "median": 0.009778769499462214,
+        "p95": 0.012343934848468052,
+        "p99": 0.013110665528802197,
+        "maximum": 0.013940165998064913,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_2__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "285a8b2aa7c4cc91478578419c3f030dea3fff8efa6719a7120145fe08c9c7a2",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_2__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:15.347178+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_2__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 23.28027444625958,
+      "position_rms": 0.4986403706977948,
+      "observed_position_rms": 0.4986403706977948,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 5.199373483838476e-10,
+      "first_planned_objective": 52.53412211901086,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.5962096160073997,
+        "median": 0.009593479999239207,
+        "p95": 0.01211440600291098,
+        "p99": 0.017143048550969958,
+        "maximum": 0.020879020001302706,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_2__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "a716570cf99fbcf73db033788d97f21625f6a2ccc1838f9d979ab02175beced6",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_2__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:15.967607+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_2__five_step_Rademacher/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 17.958133450057883,
+      "position_rms": 0.441093027354229,
+      "observed_position_rms": 0.441093027354229,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 5.514379508575473e-10,
+      "first_planned_objective": 53.86806226086246,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.5925244429963641,
+        "median": 0.009669146500527859,
+        "p95": 0.01165418359942123,
+        "p99": 0.012503150220763926,
+        "maximum": 0.012913520000438439,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_3__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "eced87c49acc8e84e4b33e448bdbeb03e701c95e74d08c2b4695e24a1a99d211",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_3__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:16.582742+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_3__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 23.023448783997562,
+      "position_rms": 0.4924487889056961,
+      "observed_position_rms": 0.4924487889056961,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 7.028121470215032e-10,
+      "first_planned_objective": 53.86806226086246,
+      "solve_seconds": {
+        "count": 60,
+        "total": 0.5820312399955583,
+        "median": 0.0095881469987944,
+        "p95": 0.011462637200565949,
+        "p99": 0.012826242990086025,
+        "maximum": 0.01356848599971272,
+        "over_100ms": 0
+      },
+      "arrays": "results/baseline/train/common__rho_0300000__direction_3__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "31bcc4d464751ae9101fb3caea780d092ddd048877e36ab821188ffbc4ba377e",
+      "full_plans_saved": true,
+      "saved_plan_count": 60,
+      "reference_path": "results/baseline/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "8d15bf6728e6bb71ed2f7935cfdcae4cc6d62da14f0f9c485f8443d29c598772",
+      "task_id": "common__rho_0300000__direction_3__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "54cbd14709530aa2709d",
+      "theta": [
+        0.0,
+        0.0
+      ],
+      "evaluation_sha256": "77f122cd13db352606b5aba3b8ab565dcdd881a257089495ade205f8e1cc0850",
+      "finished_utc": "2026-12-03T08:08:17.186184+00:00",
+      "summary_path": "results/baseline/train/common__rho_0300000__direction_3__five_step_Rademacher/summary.json"
+    }
+  ],
+  "episode_count": 16,
+  "completed_count": 16,
+  "solver_attempts": 960,
+  "steps_applied": 960,
+  "full_plans_saved": true,
+  "elapsed_seconds": 11.211795110997627,
+  "completed_utc": "2026-12-03T08:08:17.186872+00:00",
+  "means": {
+    "rho_0200000": {
+      "count": 8,
+      "complete": true,
+      "mean_cost": 74.29657983552995,
+      "mean_rms": 0.9445440678751353,
+      "baseline_mean_cost": 74.29657983552995,
+      "baseline_mean_rms": 0.9445440678751353,
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    "rho_0300000": {
+      "count": 8,
+      "complete": true,
+      "mean_cost": 21.097838570426376,
+      "mean_rms": 0.46488865334561735,
+      "baseline_mean_cost": 21.097838570426376,
+      "baseline_mean_rms": 0.46488865334561735,
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    }
+  },
+  "episode_ratios": [
+    {
+      "task_id": "common__rho_0200000__direction_0__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0200000__direction_0__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0200000__direction_1__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0200000__direction_1__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0200000__direction_2__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0200000__direction_2__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0200000__direction_3__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0200000__direction_3__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_0__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_0__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_1__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_1__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_2__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_2__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_3__bounded_sinusoidal",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    },
+    {
+      "task_id": "common__rho_0300000__direction_3__five_step_Rademacher",
+      "cost_ratio": 1.0,
+      "rms_ratio": 1.0
+    }
+  ],
+  "constraint_values": [
+    0.050000000000000044,
+    0.050000000000000044,
+    0.050000000000000044,
+    0.050000000000000044,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009,
+    0.10000000000000009
+  ],
+  "constraint_labels": [
+    "mean__rho_0200000__cost",
+    "mean__rho_0200000__rms",
+    "mean__rho_0300000__cost",
+    "mean__rho_0300000__rms",
+    "episode__common__rho_0200000__direction_0__bounded_sinusoidal__cost",
+    "episode__common__rho_0200000__direction_0__bounded_sinusoidal__rms",
+    "episode__common__rho_0200000__direction_0__five_step_Rademacher__cost",
+    "episode__common__rho_0200000__direction_0__five_step_Rademacher__rms",
+    "episode__common__rho_0200000__direction_1__bounded_sinusoidal__cost",
+    "episode__common__rho_0200000__direction_1__bounded_sinusoidal__rms",
+    "episode__common__rho_0200000__direction_1__five_step_Rademacher__cost",
+    "episode__common__rho_0200000__direction_1__five_step_Rademacher__rms",
+    "episode__common__rho_0200000__direction_2__bounded_sinusoidal__cost",
+    "episode__common__rho_0200000__direction_2__bounded_sinusoidal__rms",
+    "episode__common__rho_0200000__direction_2__five_step_Rademacher__cost",
+    "episode__common__rho_0200000__direction_2__five_step_Rademacher__rms",
+    "episode__common__rho_0200000__direction_3__bounded_sinusoidal__cost",
+    "episode__common__rho_0200000__direction_3__bounded_sinusoidal__rms",
+    "episode__common__rho_0200000__direction_3__five_step_Rademacher__cost",
+    "episode__common__rho_0200000__direction_3__five_step_Rademacher__rms",
+    "episode__common__rho_0300000__direction_0__bounded_sinusoidal__cost",
+    "episode__common__rho_0300000__direction_0__bounded_sinusoidal__rms",
+    "episode__common__rho_0300000__direction_0__five_step_Rademacher__cost",
+    "episode__common__rho_0300000__direction_0__five_step_Rademacher__rms",
+    "episode__common__rho_0300000__direction_1__bounded_sinusoidal__cost",
+    "episode__common__rho_0300000__direction_1__bounded_sinusoidal__rms",
+    "episode__common__rho_0300000__direction_1__five_step_Rademacher__cost",
+    "episode__common__rho_0300000__direction_1__five_step_Rademacher__rms",
+    "episode__common__rho_0300000__direction_2__bounded_sinusoidal__cost",
+    "episode__common__rho_0300000__direction_2__bounded_sinusoidal__rms",
+    "episode__common__rho_0300000__direction_2__five_step_Rademacher__cost",
+    "episode__common__rho_0300000__direction_2__five_step_Rademacher__rms",
+    "episode__common__rho_0300000__direction_3__bounded_sinusoidal__cost",
+    "episode__common__rho_0300000__direction_3__bounded_sinusoidal__rms",
+    "episode__common__rho_0300000__direction_3__five_step_Rademacher__cost",
+    "episode__common__rho_0300000__direction_3__five_step_Rademacher__rms"
+  ],
+  "feasible": true,
+  "all_complete_and_clean": true,
+  "baseline_complete_and_clean": true,
+  "maximum_mean_ratio": 1.0,
+  "maximum_episode_ratio": 1.0
+}

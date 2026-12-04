@@ -1,0 +1,110 @@
+{
+  "vendor/CG01D/code/block_mpc.py": {
+    "F_path": "vendor/CG01D/code/block_mpc.py",
+    "sha256": "22770533e2b235649406521d0604d4886d3df09bcce452c3490a6e8e8ba09ede"
+  },
+  "vendor/CG01D/upstream/CG01C/closed_loop/tube_mpc.py": {
+    "F_path": "vendor/CG01D/upstream/CG01C/closed_loop/tube_mpc.py",
+    "sha256": "0c72ea1885cb7d90cf174b49db71466ba3891d5160a6b815d286bb4f181a075c"
+  },
+  "vendor/CG01D/upstream/CG01C/audit/exact_physical.py": {
+    "F_path": "vendor/CG01D/upstream/CG01C/audit/exact_physical.py",
+    "sha256": "bb4a4ba621757de0bc05efd30acda0e5c5fdcb1f8743b24cfbec8e81e69ae849"
+  },
+  "backend.py": {
+    "F_path": "f_pilot/backend.py",
+    "sha256": "eacfbada969e141b842630824365c8bb5dddb6c2592d6bfedbbc862a206407d3"
+  },
+  "requirements.txt": {
+    "F_path": "requirements_F.txt",
+    "sha256": "11de09495dabd7e995826a99822181df5e7cf4aa01e03f340afed37353d33f48"
+  },
+  "inputs/tasks.json": {
+    "F_path": "results/tasks.json",
+    "sha256": "be16fcb050d5e41763bc3ecea71c0539db336b157f91679dbf5ffe7c621a2df7"
+  },
+  "inputs/evaluation.json": {
+    "F_path": "results/baseline/evaluation.json",
+    "sha256": "6c922096abcf1a9910c60c9c89804840cd2695fba821c80a558903d121c4d491"
+  },
+  "inputs/physical_weights.npz": {
+    "F_path": "vendor/CG01D/upstream/CG01C/closed_loop/results/physical_weights.npz",
+    "sha256": "90f341f621cbb64da74dc0926ae115c404249434839deb7e162fd40acf580ea1"
+  },
+  "inputs/F_protocol.json": {
+    "F_path": "f_pilot/trial/protocol.json",
+    "sha256": "5ee9a3e7f6339922711e1d6b5d41d914f3672f5a8091f344352035d44494eade"
+  },
+  "inputs/AUTHOR/X.npz": {
+    "F_path": "f_pilot/trial/candidates/0_0_0_0/design/references/rho_0300000/X/reference.npz",
+    "sha256": "8be392ed4390a1a009b30085e2dfef49842b18bcbae058ff2dc7457c337fbd36"
+  },
+  "inputs/AUTHOR/Y.npz": {
+    "F_path": "f_pilot/trial/candidates/0_0_0_0/design/references/rho_0300000/Y/reference.npz",
+    "sha256": "fda1d7dfc68bdfee1a86ee00887f5034078634fde9326cb60d8ff4830d79e43e"
+  },
+  "inputs/AUTHOR/Z.npz": {
+    "F_path": "f_pilot/trial/candidates/0_0_0_0/design/references/rho_0300000/Z/reference.npz",
+    "sha256": "e1eb0c8b12cf9326ca6155ba5b869251506939802573f6cfcb19d0d96754b90c"
+  },
+  "inputs/AUTHOR/product.npz": {
+    "F_path": "f_pilot/trial/candidates/0_0_0_0/design/references/rho_0300000/reference.npz",
+    "sha256": "d9c55fb0b8ab9ffdbb491b7217f676166af82283441e0d1dde813c50cf61b884"
+  },
+  "inputs/AUTHOR/capacity_certificate.json": {
+    "F_path": "f_pilot/trial/candidates/0_0_0_0/design/capacity_certificate.json",
+    "sha256": "dd7890ffe7528490fde13ef1b5bd8944f31c961c616af2dbda71e92602075159"
+  },
+  "inputs/AUTHOR/F_sentinels.json": {
+    "F_path": "f_pilot/trial/candidates/0_0_0_0/sentinels/cohort_summary.json",
+    "sha256": "30658cd4f62213ac35621ab3c50493ff09057cccdf2d20ebd12b2508c8da175c"
+  },
+  "inputs/BA/X.npz": {
+    "F_path": "f_pilot/trial/candidates/0_1000000_0_1000000/design/references/rho_0300000/X/reference.npz",
+    "sha256": "501b8ea809f4ba1162598c495b8622ccf74ce1d473b0528906eef59d5ebb479a"
+  },
+  "inputs/BA/Y.npz": {
+    "F_path": "f_pilot/trial/candidates/0_1000000_0_1000000/design/references/rho_0300000/Y/reference.npz",
+    "sha256": "a080c720f158319512027b00ebb94cd77b4b2442adc42ca4f7df6b181ff9d758"
+  },
+  "inputs/BA/Z.npz": {
+    "F_path": "f_pilot/trial/candidates/0_1000000_0_1000000/design/references/rho_0300000/Z/reference.npz",
+    "sha256": "e1eb0c8b12cf9326ca6155ba5b869251506939802573f6cfcb19d0d96754b90c"
+  },
+  "inputs/BA/product.npz": {
+    "F_path": "f_pilot/trial/candidates/0_1000000_0_1000000/design/references/rho_0300000/reference.npz",
+    "sha256": "56f7b0142332ea177dae7363de90448b6ccd3f6de6c12425c6a24d16c1164cc8"
+  },
+  "inputs/BA/capacity_certificate.json": {
+    "F_path": "f_pilot/trial/candidates/0_1000000_0_1000000/design/capacity_certificate.json",
+    "sha256": "014ac09d44befd072a8087cc3d8f12d143bde86a25af90f6a8b54acd3cdafa39"
+  },
+  "inputs/BA/F_sentinels.json": {
+    "F_path": "f_pilot/trial/candidates/0_1000000_0_1000000/sentinels/cohort_summary.json",
+    "sha256": "3d5d19445afd981a09384bf75c974b28cf3a2702ae8baa11a874e9dcc7358ace"
+  },
+  "inputs/RR/X.npz": {
+    "F_path": "f_pilot/trial/candidates/1000000_0_1000000_0/design/references/rho_0300000/X/reference.npz",
+    "sha256": "5858fd02b075f483701fe90e798e1b698bfc8486d1d664ed00c7b9aabd417112"
+  },
+  "inputs/RR/Y.npz": {
+    "F_path": "f_pilot/trial/candidates/1000000_0_1000000_0/design/references/rho_0300000/Y/reference.npz",
+    "sha256": "16a46b25b7a0a42107181755d3eb78b551b231dbb521754577ca2f3b6b49a8e8"
+  },
+  "inputs/RR/Z.npz": {
+    "F_path": "f_pilot/trial/candidates/1000000_0_1000000_0/design/references/rho_0300000/Z/reference.npz",
+    "sha256": "e1eb0c8b12cf9326ca6155ba5b869251506939802573f6cfcb19d0d96754b90c"
+  },
+  "inputs/RR/product.npz": {
+    "F_path": "f_pilot/trial/candidates/1000000_0_1000000_0/design/references/rho_0300000/reference.npz",
+    "sha256": "85719a5268d543d380a7b78290b23d1084cf1f42544f644b72c850d433524ff7"
+  },
+  "inputs/RR/capacity_certificate.json": {
+    "F_path": "f_pilot/trial/candidates/1000000_0_1000000_0/design/capacity_certificate.json",
+    "sha256": "6690badeafd6813eb5f0b4bd1045fcec4f42a3db1f02c31f74f532fd3d676b30"
+  },
+  "inputs/RR/F_sentinels.json": {
+    "F_path": "f_pilot/trial/candidates/1000000_0_1000000_0/sentinels/cohort_summary.json",
+    "sha256": "7a43a1e61c7faeb453efeffad651db95d78175ca61a3356b2d2778268d9a4ee9"
+  }
+}
