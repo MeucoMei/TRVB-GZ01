@@ -1,0 +1,368 @@
+{
+  "kind": "CG01F_SMALL_MECHANISM_PILOT",
+  "timestamp": "2026-12-03T08:48:07.983860+00:00",
+  "geometry": {
+    "kind": "CG01F_TWO_SIMPLEX_FOUR_PARAMETER_FAMILY",
+    "anchors": {
+      "X": [
+        [
+          [
+            0.2215757121050043,
+            0.9646434311692785,
+            0.056467804287995686,
+            0.13106731700166244
+          ],
+          [
+            -0.9594467368901617,
+            9.553991822595866e-12,
+            -0.11842528751165528,
+            0.255807369613549
+          ],
+          [
+            -6.122196321216763e-12,
+            4.70247262643731e-12,
+            0.8179835696400738,
+            0.5752415838574979
+          ],
+          [
+            0.08283388505308165,
+            -2.429434979501806e-12,
+            -0.6051905253661438,
+            0.7917594176857411
+          ]
+        ],
+        [
+          [
+            0.1645196542105731,
+            0.9784720941045122,
+            0.11566173530209072,
+            0.04634660099806274
+          ],
+          [
+            -0.46757989217522067,
+            -0.8784732278398564,
+            -0.08873647033556847,
+            -0.04218614979371224
+          ],
+          [
+            0.1532372665697571,
+            0.9680973296329365,
+            0.0836302673094277,
+            0.17975505245071785
+          ],
+          [
+            0.14909684080073118,
+            0.9626812139675325,
+            -0.09326320059057269,
+            0.20571093250686034
+          ]
+        ],
+        [
+          [
+            0.16446970849854511,
+            0.9778566622097576,
+            0.11780468984169772,
+            0.053554815000118126
+          ],
+          [
+            -0.46751516822944145,
+            -0.8782023336623622,
+            -0.09100350707387182,
+            -0.04368741610159766
+          ],
+          [
+            0.14261157373302208,
+            0.9658510021770055,
+            0.08272699224020515,
+            0.1998750244176444
+          ],
+          [
+            0.14177905390690093,
+            0.9655131915740959,
+            -0.08871246328737639,
+            0.19953214183973783
+          ]
+        ]
+      ],
+      "Y": [
+        [
+          [
+            0.2215757121050043,
+            0.9646434311692785,
+            0.056467804287995686,
+            0.13106731700166244
+          ],
+          [
+            -0.9594467368901617,
+            9.553991822595866e-12,
+            -0.11842528751165528,
+            0.255807369613549
+          ],
+          [
+            -6.122196321216763e-12,
+            4.70247262643731e-12,
+            0.8179835696400738,
+            0.5752415838574979
+          ],
+          [
+            0.08283388505308165,
+            -2.429434979501806e-12,
+            -0.6051905253661438,
+            0.7917594176857411
+          ]
+        ],
+        [
+          [
+            0.16452395321043137,
+            0.9787055570476545,
+            0.117852807477239,
+            0.03432225508012419
+          ],
+          [
+            -0.4675344482024718,
+            -0.8784722507702365,
+            -0.09534116924484784,
+            -0.024659801655940845
+          ],
+          [
+            0.14812441828057296,
+            0.9682372159736706,
+            0.09868351824190612,
+            0.1756058471122095
+          ],
+          [
+            0.15079023853482815,
+            0.9636570318914095,
+            -0.0886127838840067,
+            0.2019287086601977
+          ]
+        ],
+        [
+          [
+            0.1645165231726261,
+            0.9783386461573782,
+            0.12099120134759365,
+            0.03389596192181841
+          ],
+          [
+            -0.45834251163518486,
+            -0.8830566362585701,
+            -0.09351736570278356,
+            -0.03725079193335016
+          ],
+          [
+            0.14804265786722096,
+            0.9668707666229502,
+            0.08367350193826131,
+            0.190376041494053
+          ],
+          [
+            0.15351729383146223,
+            0.9653037952744711,
+            -0.0880405246849951,
+            0.19201533620145386
+          ]
+        ]
+      ]
+    },
+    "parameter_order": [
+      "X_RR",
+      "X_BA",
+      "Y_RR",
+      "Y_BA"
+    ],
+    "domain": "each pair nonnegative with sum<=1",
+    "condition_limit": 1000,
+    "fixed_Z_capacity": 3.128297617885867
+  },
+  "tasks": [
+    {
+      "id": "common__rho_0300000__direction_0__bounded_sinusoidal",
+      "group": "common",
+      "rho": 0.3,
+      "direction_index": 0,
+      "profile": "bounded_sinusoidal",
+      "x0": [
+        0.14955701668844074,
+        -0.467475402885099,
+        0.037843517825718355,
+        0.9686452981192087,
+        0.9541833191851617,
+        -0.8080616589643654,
+        -0.08301179399308879,
+        -0.17978254834019713,
+        0.14402106640538162,
+        -0.23701603073468938
+      ],
+      "common_radius_lower": 0.214599609375,
+      "preparation_valid": true,
+      "initial_checks": {
+        "BA_TR": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.907232641071513e-10
+        },
+        "DUAL_RR": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 6.634550027417863e-10
+        },
+        "SLSQP_FD": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.634383155011079e-13
+        },
+        "DF_PATTERN": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.711945625346381e-10
+        },
+        "modal20": {
+          "accepted": true,
+          "status": "AlmostSolved",
+          "numerical_residual": 7.90852551849075e-09
+        },
+        "aligned20": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 1.9771703718696187e-09
+        },
+        "author24": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.101545492130043e-13
+        }
+      },
+      "unavailable_methods": [],
+      "reason": null,
+      "cohort": "train"
+    },
+    {
+      "id": "common__rho_0300000__direction_1__five_step_Rademacher",
+      "group": "common",
+      "rho": 0.3,
+      "direction_index": 1,
+      "profile": "five_step_Rademacher",
+      "x0": [
+        -0.7429687500000001,
+        0.13760499565180048,
+        0.08554036633284387,
+        -0.7390359604969955,
+        0.589033994544454,
+        0.41078380006887416,
+        0.00027203777823657277,
+        -0.04537501516987163,
+        0.10829353013534239,
+        0.060991137277220143
+      ],
+      "common_radius_lower": 0.232177734375,
+      "preparation_valid": true,
+      "initial_checks": {
+        "BA_TR": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.339434228617378e-10
+        },
+        "DUAL_RR": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.201001976844587e-10
+        },
+        "SLSQP_FD": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.4739212334832246e-12
+        },
+        "DF_PATTERN": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 3.378933383091365e-10
+        },
+        "modal20": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 2.3266384478748403e-09
+        },
+        "aligned20": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 3.278298075712338e-10
+        },
+        "author24": {
+          "accepted": true,
+          "status": "Solved",
+          "numerical_residual": 4.266481265502442e-12
+        }
+      },
+      "unavailable_methods": [],
+      "reason": null,
+      "cohort": "train"
+    }
+  ],
+  "profiles_sha256": "90fab68767a874e3b7a6737ea3db497161fc8bf821917f4a77b09e37884c1758",
+  "tasks_file_sha256": "be16fcb050d5e41763bc3ecea71c0539db336b157f91679dbf5ffe7c621a2df7",
+  "preflight_sha256": "b7ba8673f29cebc0c93a9ca66f7155759f97e2928d9e71832e5894cd105cd105",
+  "baseline_capacity_reference": 0.7061346323562877,
+  "methods": [
+    "PERF_STEER",
+    "CAP_POST",
+    "DIRECT_POLL"
+  ],
+  "seeds": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "new_queries_per_method": 3,
+  "steps": [
+    0.25,
+    0.125,
+    0.25
+  ],
+  "common_total_budget_per_method": 8,
+  "primary_gate_access": "At least one newly assembled or generated non-original-seed template has exact capacity lower >= 1.01 * author upper; and both adaptive methods receive a high-capacity seed. Known high seeds alone insufficient.",
+  "activation_gate": "Same seed evidence: PERF_STEER vs CAP_POST different ranked center and different next proposed candidate at round 1, due only to graded performance penalty. Then evaluate round 1; further rounds only if access and activation PASS.",
+  "selection": "max exact lower among evaluated finite-task protected candidates (mean ratios <=1.05 and per-episode ratios <=1.10); tie lexicographic coordinate. All methods use same final rule.",
+  "perf_center": "numerical capacity / author capacity - 2 * max(0,-min(constraint_values)); no score for unavailable/failed reference or closed loop. Permits infeasible center, final never accepts infeasible.",
+  "cap_center": "numerical capacity / author capacity, including failed closed-loop designs if capacity numerically valid",
+  "direct_center": "Conventional feasible-first coordinate poll, center = best protected numerical capacity; no violation ranking",
+  "proposals": "For selected center, interpolate one block toward one of the three anchors. Deterministic order X,Y, alternate anchor index 0,1,2 rotated by round number; skip visited; if exhausted use both blocks toward anchor pairs. Steps .25,.125,.25; all methods same.",
+  "actual_scientific_goal": "mechanism only, no independent generalization or runtime claim. 10% capacity goal is exploratory, not a new broad efficacy claim.",
+  "backend": "proxqp",
+  "reference_backend": "legacy QP matrices via ProxQP numerical gap and physical checks, Fraction exact rationals; Clarabel if explicitly configured",
+  "file_hashes": {
+    "f_pilot/run_f.py": "9080663da393d9bf5464a2b7b6dc296bb0e968aa64f7de94fbf2b53ab3c3bc2f",
+    "f_pilot/backend.py": "eacfbada969e141b842630824365c8bb5dddb6c2592d6bfedbbc862a206407d3",
+    "code/oracle_f.py": "7a1fcbaa283f48001e57ea5a979197efe2e67bb1937a510baa061ec71ba6c42c",
+    "code/oracle.py": "8e33d471b482dfde66762b593a93840ed9d030d2317a4ad7fe97b648063be216",
+    "vendor/CG01D/code/block_mpc.py": "22770533e2b235649406521d0604d4886d3df09bcce452c3490a6e8e8ba09ede"
+  },
+  "no_adaptive_task_change": true
+}

@@ -1,0 +1,170 @@
+{
+  "kind": "CG01E_FIXED_CANDIDATE_COHORT",
+  "candidate_id": "fdb7d58fe263be78b3cd",
+  "theta": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+  ],
+  "evaluation_sha256": "c61dd11c70f05528269ca0956ff51f400a7c1f89ee6d414cd8cd36cf354dcb66",
+  "folder": "f_pilot/trial/candidates/0_1000000_0_1000000/sentinels",
+  "episode_rows": [
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 19.184170449278092,
+      "position_rms": 0.4516016482755776,
+      "observed_position_rms": 0.4516016482755776,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 0.0
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 1.1946155002717784e-11,
+      "first_planned_objective": 46.55666227964632,
+      "solve_seconds": {
+        "count": 60,
+        "total": 8.443740888000548,
+        "median": 0.13380818650000492,
+        "p95": 0.2177632234999521,
+        "p99": 0.2282146490699688,
+        "maximum": 0.22968046100004358,
+        "over_100ms": 47
+      },
+      "arrays": "f_pilot/trial/candidates/0_1000000_0_1000000/sentinels/common__rho_0300000__direction_0__bounded_sinusoidal/trajectory.npz",
+      "arrays_sha256": "96fb802a49f6525f98e7c7909b92e08201abb19b5d35a434a28d3c63e9196105",
+      "full_plans_saved": false,
+      "saved_plan_count": 2,
+      "reference_path": "f_pilot/trial/candidates/0_1000000_0_1000000/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "56f7b0142332ea177dae7363de90448b6ccd3f6de6c12425c6a24d16c1164cc8",
+      "task_id": "common__rho_0300000__direction_0__bounded_sinusoidal",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "bounded_sinusoidal",
+      "candidate_id": "fdb7d58fe263be78b3cd",
+      "theta": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "evaluation_sha256": "c61dd11c70f05528269ca0956ff51f400a7c1f89ee6d414cd8cd36cf354dcb66",
+      "finished_utc": "2026-12-03T08:48:18.051100+00:00",
+      "summary_path": "f_pilot/trial/candidates/0_1000000_0_1000000/sentinels/common__rho_0300000__direction_0__bounded_sinusoidal/summary.json"
+    },
+    {
+      "status": "COMPLETED",
+      "completed": true,
+      "failure": null,
+      "steps_applied": 60,
+      "solver_attempts": 60,
+      "planned_steps": 60,
+      "actual_quadratic_cost": 43.03075435148908,
+      "position_rms": 0.7313009855702836,
+      "observed_position_rms": 0.7313009855702836,
+      "physical_maxima": {
+        "state": 0.0,
+        "input": 0.0,
+        "successor_tube": 3.469446951953614e-17
+      },
+      "violations": {
+        "state": 0,
+        "input": 0,
+        "successor_tube": 0
+      },
+      "max_plan_residual": 9.12593264845718e-12,
+      "first_planned_objective": 54.33180079394012,
+      "solve_seconds": {
+        "count": 60,
+        "total": 8.303654909999636,
+        "median": 0.1390014604999692,
+        "p95": 0.24332081934994676,
+        "p99": 0.25975251853998654,
+        "maximum": 0.26303993599992737,
+        "over_100ms": 46
+      },
+      "arrays": "f_pilot/trial/candidates/0_1000000_0_1000000/sentinels/common__rho_0300000__direction_1__five_step_Rademacher/trajectory.npz",
+      "arrays_sha256": "233cd13603f29b2306e3b4343a8af30def05c3abdae08a5d164a939a7bdf224e",
+      "full_plans_saved": false,
+      "saved_plan_count": 2,
+      "reference_path": "f_pilot/trial/candidates/0_1000000_0_1000000/design/references/rho_0300000/reference.npz",
+      "reference_sha256": "56f7b0142332ea177dae7363de90448b6ccd3f6de6c12425c6a24d16c1164cc8",
+      "task_id": "common__rho_0300000__direction_1__five_step_Rademacher",
+      "cohort": "train",
+      "rho": 0.3,
+      "profile": "five_step_Rademacher",
+      "candidate_id": "fdb7d58fe263be78b3cd",
+      "theta": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "evaluation_sha256": "c61dd11c70f05528269ca0956ff51f400a7c1f89ee6d414cd8cd36cf354dcb66",
+      "finished_utc": "2026-12-03T08:48:26.368329+00:00",
+      "summary_path": "f_pilot/trial/candidates/0_1000000_0_1000000/sentinels/common__rho_0300000__direction_1__five_step_Rademacher/summary.json"
+    }
+  ],
+  "episode_count": 2,
+  "completed_count": 2,
+  "solver_attempts": 120,
+  "steps_applied": 120,
+  "full_plans_saved": false,
+  "elapsed_seconds": 16.826466389000075,
+  "completed_utc": "2026-12-03T08:48:26.368819+00:00",
+  "means": {
+    "rho_0300000": {
+      "count": 2,
+      "complete": true,
+      "mean_cost": 31.107462400383586,
+      "mean_rms": 0.5914513169229305,
+      "baseline_mean_cost": 23.833177002380296,
+      "baseline_mean_rms": 0.48819822332766305,
+      "cost_ratio": 1.3052167739649978,
+      "rms_ratio": 1.2114982985629739
+    }
+  },
+  "episode_ratios": [
+    {
+      "task_id": "common__rho_0300000__direction_0__bounded_sinusoidal",
+      "cost_ratio": 1.2808649417605336,
+      "rms_ratio": 1.2505824566781691
+    },
+    {
+      "task_id": "common__rho_0300000__direction_1__five_step_Rademacher",
+      "cost_ratio": 1.3163743998753834,
+      "rms_ratio": 1.1885596010903257
+    }
+  ],
+  "constraint_values": [
+    -0.25521677396499776,
+    -0.16149829856297382,
+    -0.18086494176053347,
+    -0.15058245667816905,
+    -0.21637439987538332,
+    -0.08855960109032557
+  ],
+  "constraint_labels": [
+    "mean__rho_0300000__cost",
+    "mean__rho_0300000__rms",
+    "episode__common__rho_0300000__direction_0__bounded_sinusoidal__cost",
+    "episode__common__rho_0300000__direction_0__bounded_sinusoidal__rms",
+    "episode__common__rho_0300000__direction_1__five_step_Rademacher__cost",
+    "episode__common__rho_0300000__direction_1__five_step_Rademacher__rms"
+  ],
+  "feasible": false,
+  "all_complete_and_clean": true,
+  "baseline_complete_and_clean": true,
+  "maximum_mean_ratio": 1.3052167739649978,
+  "maximum_episode_ratio": 1.3163743998753834
+}
