@@ -1,0 +1,101 @@
+{
+  "status": "AVAILABLE",
+  "rho": 0.5,
+  "blocks": [
+    {
+      "axis": "X",
+      "status": "PASS",
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "normal_roundoff_max": 2.7755575615628914e-17,
+      "exact_G_F_used": true,
+      "vertex_mapping": [
+        6,
+        14,
+        2,
+        10,
+        7,
+        15,
+        3,
+        11,
+        4,
+        12,
+        0,
+        8,
+        5,
+        13,
+        1,
+        9
+      ],
+      "archive_sha": "7308b1ff54a996db45eab1bf91a60eea62bb31cc0f86cb4b0e9306657bc48fe1"
+    },
+    {
+      "axis": "Y",
+      "status": "PASS",
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "normal_roundoff_max": 0.0,
+      "exact_G_F_used": true,
+      "vertex_mapping": [
+        6,
+        14,
+        2,
+        10,
+        7,
+        15,
+        3,
+        11,
+        4,
+        12,
+        0,
+        8,
+        5,
+        13,
+        1,
+        9
+      ],
+      "archive_sha": "e5b448d8f98a4febd6b383e5fc69e04ddacafc8e4e7994db919d55f38c3ad5e2"
+    },
+    {
+      "axis": "Z",
+      "status": "PASS",
+      "permutation": [
+        0,
+        1
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "normal_roundoff_max": 0.0,
+      "exact_G_F_used": true,
+      "vertex_mapping": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "archive_sha": "0ed22f3944ff49630dacc77e0df544218c390d742f4b41d39030e1aef223ebf8"
+    }
+  ]
+}

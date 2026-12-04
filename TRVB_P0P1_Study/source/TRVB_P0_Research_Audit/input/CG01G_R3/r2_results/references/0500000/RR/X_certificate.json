@@ -1,0 +1,184 @@
+{
+  "format": "cg01c-exact-operating-reference-v1",
+  "scope": "Literal stored physical reference at fixed operating W; robust invariance and strict origin inclusion, no stability or flight claim.",
+  "disturbance_semantics": "The supplied w already contains the common operating scale; metadata disturbance_scale is not multiplied again.",
+  "status": "PASS",
+  "certifies_original_float_reference": true,
+  "requires_controller_reference_replacement": false,
+  "original_reference_sha256": "07c9decc219e7e3c439b1120488ab4d184b6e8af54f9e8c7c49d2d6775c8048a",
+  "original_y_exact": [
+    [
+      "8818467938643383",
+      "144115188075855872"
+    ],
+    [
+      "7210855637688357",
+      "72057594037927936"
+    ],
+    [
+      "6941085418809603",
+      "144115188075855872"
+    ],
+    [
+      "1551196603083375",
+      "36028797018963968"
+    ],
+    [
+      "8818467938643383",
+      "144115188075855872"
+    ],
+    [
+      "7210855637688357",
+      "72057594037927936"
+    ],
+    [
+      "6941085418809603",
+      "144115188075855872"
+    ],
+    [
+      "1551196603083375",
+      "36028797018963968"
+    ]
+  ],
+  "original_vertex_inputs_exact": [
+    [
+      [
+        "-638156979447721",
+        "1125899906842624"
+      ]
+    ],
+    [
+      [
+        "-3561119990266855",
+        "9007199254740992"
+      ]
+    ],
+    [
+      [
+        "5927222224250503",
+        "18014398509481984"
+      ]
+    ],
+    [
+      [
+        "566427730789047",
+        "1125899906842624"
+      ]
+    ],
+    [
+      [
+        "-6147035817484709",
+        "9007199254740992"
+      ]
+    ],
+    [
+      [
+        "-572403135413793",
+        "1125899906842624"
+      ]
+    ],
+    [
+      [
+        "5530233234950567",
+        "36028797018963968"
+      ]
+    ],
+    [
+      [
+        "1756658376633927",
+        "4503599627370496"
+      ]
+    ],
+    [
+      [
+        "-1756658376633927",
+        "4503599627370496"
+      ]
+    ],
+    [
+      [
+        "-5530233234950567",
+        "36028797018963968"
+      ]
+    ],
+    [
+      [
+        "572403135413793",
+        "1125899906842624"
+      ]
+    ],
+    [
+      [
+        "6147035817484709",
+        "9007199254740992"
+      ]
+    ],
+    [
+      [
+        "-566427730789047",
+        "1125899906842624"
+      ]
+    ],
+    [
+      [
+        "-5927222224250503",
+        "18014398509481984"
+      ]
+    ],
+    [
+      [
+        "3561119990266855",
+        "9007199254740992"
+      ]
+    ],
+    [
+      [
+        "638156979447721",
+        "1125899906842624"
+      ]
+    ]
+  ],
+  "direct_vertex_replay": {
+    "all_exact_inequalities_pass": true,
+    "vertices_checked": 16,
+    "active_face_identities_exact": 64,
+    "inequality_counts": {
+      "configuration": 128,
+      "state": 128,
+      "input": 32,
+      "propagation": 128
+    },
+    "inequalities_checked": 416,
+    "maximum_residual_by_kind_exact": {
+      "configuration": [
+        "0",
+        "1"
+      ],
+      "state": [
+        "-6447559343956329791676389923603994865367387992776478996831327038915",
+        "346601415088890613051884930058056408815988831920945447037895370638790190170112"
+      ],
+      "input": [
+        "-927201934543731",
+        "9007199254740992"
+      ],
+      "propagation": [
+        "-28179611105826304340394336946680194840178002689467413246462658246859765493534595981990006916223710346287535",
+        "4376766890990806802036957168850921811353886879147415647288979541628120574280887961104096158579358960265734456868864"
+      ]
+    },
+    "maximum_residual_by_kind": {
+      "configuration": 0.0,
+      "state": -1.8602230294711192e-11,
+      "input": -0.10294009362074374,
+      "propagation": -6.438453727986194e-09
+    },
+    "origin_strictly_inside": true,
+    "full_dimensional_reference": true,
+    "disturbance_full_rank_exact": true,
+    "first_violations": [],
+    "vertices_sha256": "b34f842685bb3856bc91e97bb2da5d967dfdde61b13ee41a36aef626cdde8301"
+  },
+  "repair_attempts": [],
+  "certifier_sha256": "bb4a4ba621757de0bc05efd30acda0e5c5fdcb1f8743b24cfbec8e81e69ae849"
+}
