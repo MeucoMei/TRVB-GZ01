@@ -1,9 +1,9 @@
 {
-  "scope": "Original 65-asset recovered archive inventory. Twelve complete original ZIPs restored losslessly and verified against the original SHA-256 and Git blob hashes. Historical archives and original text artifacts tracked separately. No experiments rerun.",
+  "scope": "65 original assets in recovered R12 archive. Twelve full research ZIPs were newly transferred and verified against original SHA-256 and Git blob hashes; three historical archive payloads now have all their Git blob hashes matching the original local archive bytes. Original text results counted separately. No experiment rerun.",
   "statuses": {
-    "pending_original_payload": 46,
+    "pending_original_payload": 45,
     "original_zip_uploaded_sha256_and_git_blob_verified": 12,
-    "existing_archive_all_git_blobs_match_local_original": 2,
+    "existing_archive_all_git_blobs_match_local_original": 3,
     "original_csv_uploaded_blob_verified": 1,
     "original_json_uploaded_blob_verified_in_initial_batch": 4
   },
@@ -24,27 +24,15 @@
     {
       "name": "TRVB_P0P1_Reproducible_Study.zip",
       "bytes": 65301940,
-      "remote_size": 54525952,
-      "part_count": 52,
+      "remote_size": 65301940,
+      "part_count": 63,
       "matching_manifest": true,
       "contiguous": true,
-      "qualified": false,
+      "qualified": true,
       "location": "archives/parts/TRVB_P0P1_Reproducible_Study.zip",
-      "git_blob_matches": 52,
+      "git_blob_matches": 63,
       "expected_blob_count": 63,
-      "missing_parts": [
-        52,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
-        60,
-        61,
-        62
-      ]
+      "missing_parts": []
     },
     {
       "name": "TRVB_P0_Novelty_Audit.zip",
@@ -360,8 +348,8 @@
       "name": "TRVB_P0P1_Reproducible_Study.zip",
       "bytes": 65301940,
       "sha256": "f66dde022c775147328be676ac197cf23dae36dca1d705291d47fb8f0a6bcb1c",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "existing_archive_all_git_blobs_match_local_original",
+      "repository_path": "archives/parts/TRVB_P0P1_Reproducible_Study.zip"
     },
     {
       "name": "TRVB_P0P1_Research_and_Reproduction.zip",
