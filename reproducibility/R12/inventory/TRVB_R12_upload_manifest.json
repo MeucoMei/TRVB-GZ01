@@ -1,0 +1,605 @@
+{
+  "dataset": "TRVB R12 language-refined reproducibility archive",
+  "scope": "Recovered from accessible project archives; not proof that all upstream records were ever retained. No new experiments performed. Original ZIP files retained byte-for-byte.",
+  "source_manuscript_excluded": {
+    "name": "TRVB_R12_Language_Refined_Source.zip",
+    "bytes": 11800506,
+    "sha256": "8d5071cc058e18a716dd23c4b4874dfc063179d2e9ac110aafca56f35092332f",
+    "note": "Original full submission source excluded from default evidence release to avoid automatically publishing manuscript. Research evidence, figure source and rendered figures extracted to TRVB_R12_Evidence_and_Figure_Sources.zip."
+  },
+  "asset_count": 65,
+  "total_bytes": 1059689795,
+  "assets": [
+    {
+      "name": "CG01A_Final_Audit.zip",
+      "bytes": 267831777,
+      "sha256": "ad8c5173e3cb6ce0029be5e2a2c0e670e227301fb4d196aaa2cca96dbd591fef",
+      "zip_crc": "PASS",
+      "zip_members": 2730,
+      "potential_secret_filenames": [],
+      "volume": "04_CG01A"
+    },
+    {
+      "name": "CG01B_Independent_Research_Package.zip",
+      "bytes": 11654610,
+      "sha256": "cfa8d5c00e86ef33bfbf13928c4cdc5fc6b10e3c83c0d9f7083c12b83579e2fb",
+      "zip_crc": "PASS",
+      "zip_members": 2284,
+      "potential_secret_filenames": [],
+      "volume": "05_CG01B_to_D"
+    },
+    {
+      "name": "CG01C_Independent_Method_Pilot.zip",
+      "bytes": 34065017,
+      "sha256": "54a109fe32e303bce4961080692fa519b9eb53144cb7989a55a47ccfedbbb781",
+      "zip_crc": "PASS",
+      "zip_members": 1510,
+      "potential_secret_filenames": [],
+      "volume": "05_CG01B_to_D"
+    },
+    {
+      "name": "CG01D_Reproducible_Study.zip",
+      "bytes": 110814287,
+      "sha256": "e9ef9939df8bed8d185247a8ab2a8869c9e1119889807bdaf1a19bee1adb1150",
+      "zip_crc": "PASS",
+      "zip_members": 2566,
+      "potential_secret_filenames": [],
+      "volume": "05_CG01B_to_D"
+    },
+    {
+      "name": "CG01E_Reproducible_Study.zip",
+      "bytes": 128056274,
+      "sha256": "2ef6a542861bb2dc1544f4ce078defd6bf0739d234a2499a187e396fa59f2651",
+      "zip_crc": "PASS",
+      "zip_members": 8108,
+      "potential_secret_filenames": [],
+      "volume": "06_CG01E_to_F"
+    },
+    {
+      "name": "CG01F_Mechanism_Pilot.zip",
+      "bytes": 35847426,
+      "sha256": "8106f458202d5ae6278bca2bfa8cc6c9e0f34cb93d0ffa9f514aef7eaad815e1",
+      "zip_crc": "PASS",
+      "zip_members": 1927,
+      "potential_secret_filenames": [],
+      "volume": "06_CG01E_to_F"
+    },
+    {
+      "name": "CG01G_R3_Reproducible_Study.zip",
+      "bytes": 8894482,
+      "sha256": "13e6025850426738cf5435a192ec6f6aa1602e59d2f2b563b189f75f5189384d",
+      "zip_crc": "PASS",
+      "zip_members": 495,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_ClosedLoop_1.zip",
+      "bytes": 8425166,
+      "sha256": "bb264ba8384bf2ab034bef7cc5e6ade4ec3a8d94979f4e23f9bcb8f383dae3f6",
+      "zip_crc": "PASS",
+      "zip_members": 64,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_Core.zip",
+      "bytes": 2410285,
+      "sha256": "a8dc985cdfa86895329276c1ded5259a1eb0ab5152cd9cae920468f733d0ba6e",
+      "zip_crc": "PASS",
+      "zip_members": 149,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_Corrected_and_Boundary_1.zip",
+      "bytes": 3388975,
+      "sha256": "53a1ed1797733ca2f1721815c00ca443a67f8f5d55b5866a2ccb490c83962730",
+      "zip_crc": "PASS",
+      "zip_members": 33,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_Generalization_Audit.zip",
+      "bytes": 319573,
+      "sha256": "d0b6710e1b6a95d632d6bc08c025add64a1099b6e258da9f219f9e8f2d829cc0",
+      "zip_crc": "PASS",
+      "zip_members": 17,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_Historical_R2_1.zip",
+      "bytes": 7482787,
+      "sha256": "02dd175e3cb7482a27d9ec6a834d6b3cfb19d55d41a88be09c762f3c7bd7dd70",
+      "zip_crc": "PASS",
+      "zip_members": 7,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_Historical_R2_2.zip",
+      "bytes": 7296954,
+      "sha256": "57d594ff7004cdce77e844b5dedcd66985ceef6b19b51126fc064b1439420cb4",
+      "zip_crc": "PASS",
+      "zip_members": 7,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_Historical_R2_3.zip",
+      "bytes": 2065667,
+      "sha256": "7113b106bfde712f2e987b91df5c8029b451cb0db18fad869e70239936e5802c",
+      "zip_crc": "PASS",
+      "zip_members": 2,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_R1_Retained_1.zip",
+      "bytes": 7185362,
+      "sha256": "c65920c308bb16e714bf9296e5afecaeffabbe9fe7456a708b56b9504bf875f7",
+      "zip_crc": "PASS",
+      "zip_members": 8,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01MO_R1_Retained_2.zip",
+      "bytes": 7388712,
+      "sha256": "cb604a446cdda92129b6e1c5847a43e3542e3cc53dfa483c9465689c0d6aa789",
+      "zip_crc": "PASS",
+      "zip_members": 8,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01M_Closed_Loop_Audit.zip",
+      "bytes": 7890554,
+      "sha256": "3933fd664d11ffa88fc004b9dcfad0c3e8d890f0a10b642cac9a0dc35ef22ebf",
+      "zip_crc": "PASS",
+      "zip_members": 31,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "CG01M_Same_State_Audit.zip",
+      "bytes": 4547098,
+      "sha256": "cdcb2e5f9ac621a19b66e39ad731900fcb749107d7868ee1407d516c6009c7b4",
+      "zip_crc": "PASS",
+      "zip_members": 31,
+      "potential_secret_filenames": [],
+      "volume": "07_CG01G_to_MO"
+    },
+    {
+      "name": "R12A_Objective_Classification_Study.zip",
+      "bytes": 577964,
+      "sha256": "e16cf6fc441d532b33b6969dcfe5a0a1b588f031b723f2263913b8f3351dbe9d",
+      "zip_crc": "PASS",
+      "zip_members": 28,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "R12B_General_Value_Representation_Study.zip",
+      "bytes": 635561,
+      "sha256": "86e8f5575ceea3fbfe60fc456f184ab371f344c2f1c3e25754231a70c03daa42",
+      "zip_crc": "PASS",
+      "zip_members": 23,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "R12C_Structural_Equivalence_Study.zip",
+      "bytes": 711912,
+      "sha256": "052da2c01faf53bcdb7be753ba3b64e933575971a91f1e6831d67db10e44ff53",
+      "zip_crc": "PASS",
+      "zip_members": 25,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "R12D_Positive_Performance_Stability_Study.zip",
+      "bytes": 2117177,
+      "sha256": "070ec1fb9fb4eb6629a2e7af76f9ed002db5c1b707d202725e8cb5a8c3f0bdb4",
+      "zip_crc": "PASS",
+      "zip_members": 55,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "R6_P0P1_Research.zip",
+      "bytes": 1313641,
+      "sha256": "d29d4c9b360a325466c49cae201ea904a100548f597b5e159fd4326a18d1152c",
+      "zip_crc": "PASS",
+      "zip_members": 14,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "RC_TMPC_Core.zip",
+      "bytes": 831509,
+      "sha256": "96de664dac9382b8a91726bee8206ed0ef2e6e5dbc04e89797afab4a5637fa73",
+      "zip_crc": "PASS",
+      "zip_members": 47,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_G3_Frozen_Input.zip",
+      "bytes": 8894482,
+      "sha256": "13e6025850426738cf5435a192ec6f6aa1602e59d2f2b563b189f75f5189384d",
+      "zip_crc": "PASS",
+      "zip_members": 495,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_New_AUTHOR.zip",
+      "bytes": 4877804,
+      "sha256": "d0dd6550d8dda1821a797c6151953d32b43f1c8aa09da526932c6cec2666bbed",
+      "zip_crc": "PASS",
+      "zip_members": 210,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_New_RR.zip",
+      "bytes": 7491825,
+      "sha256": "5297f03537444dabc31a2bdcdffec39e679456195c00d7e7f6b19f85b508051a",
+      "zip_crc": "PASS",
+      "zip_members": 285,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_Nominal_Headroom_Audit.zip",
+      "bytes": 3145405,
+      "sha256": "f43a1747849c926a3e81bf9f08df5c441619c90c5e131a9af22af23cebcbfd4b",
+      "zip_crc": "PASS",
+      "zip_members": 178,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_Nonlinear_Regression_Audit.zip",
+      "bytes": 3594865,
+      "sha256": "443b0e85c24f46c808c8d906b7ff23ea82853f16cf5205b475578ab5abd1183e",
+      "zip_crc": "PASS",
+      "zip_members": 75,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_Regression.zip",
+      "bytes": 4405473,
+      "sha256": "0ab291d920611c1936873ff7f89cee18417f190834571cb22c3886ee12706049",
+      "zip_crc": "PASS",
+      "zip_members": 183,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_Trajectories_1.zip",
+      "bytes": 6736723,
+      "sha256": "62fae708f151fa67bee740cb8c07e8a88c79f0de68599d2a3304910f264ddbc4",
+      "zip_crc": "PASS",
+      "zip_members": 279,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_Trajectories_2.zip",
+      "bytes": 6594308,
+      "sha256": "193f68b17e94ef0cd0e829463c6c9153343a97fac20bd0441db4a6d14bcdf20f",
+      "zip_crc": "PASS",
+      "zip_members": 267,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_Trajectories_3.zip",
+      "bytes": 3449976,
+      "sha256": "ef2f8a8c2195ca8db37794d2ab6c029148ec32cd41dc0039c2838317ab6f9fc4",
+      "zip_crc": "PASS",
+      "zip_members": 132,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_v1_Challenge_Records.zip",
+      "bytes": 6132727,
+      "sha256": "ce571badd8bbd50c91b835725e734039648d33413a83443b8002314f31d63acb",
+      "zip_crc": "PASS",
+      "zip_members": 246,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "RC_TMPC_v1_Followup_Core.zip",
+      "bytes": 673851,
+      "sha256": "9527e8d4c0d7973bf1f7f694d3ab36d90550163721a362ccc66bd9ce4617e79a",
+      "zip_crc": "PASS",
+      "zip_members": 38,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_Boundary_ClosedLoop_Study.zip",
+      "bytes": 11077655,
+      "sha256": "d6d6aa6f89fbe8499828c173ee822060f724110d0cad572e9e560835ab38941d",
+      "zip_crc": "PASS",
+      "zip_members": 621,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_Coupled_Audit.zip",
+      "bytes": 351577,
+      "sha256": "80f3fe8f60c97056bde09c25d8725cc1aace9e73b4ab1dc1fb515a27dfc3656b",
+      "zip_crc": "PASS",
+      "zip_members": 15,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_GZ01_Core.zip",
+      "bytes": 700962,
+      "sha256": "9a724eaf4084725e94eda6c50e8c2528ebb8e3831d522b942db8ec9e457733a5",
+      "zip_crc": "PASS",
+      "zip_members": 123,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_GZ01_Original_Recovery.zip",
+      "bytes": 79077480,
+      "sha256": "839aac5c11976dc62fc4bb51b1350aa678505cecf80facc8cf050cf1f999ef8e",
+      "zip_crc": "PASS",
+      "zip_members": 8,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_GZ01_Sample_Trajectories.zip",
+      "bytes": 661168,
+      "sha256": "dedc9233d4590e8f04847276e77587ec90a37dd32e4ded39ab683644b6e6aace",
+      "zip_crc": "PASS",
+      "zip_members": 25,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_P0A_P0B_Research.zip",
+      "bytes": 753100,
+      "sha256": "6d758adebfa523f33939eb9572f2d73ed545deb8af0eafa5d601354d599ece99",
+      "zip_crc": "PASS",
+      "zip_members": 19,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_P0P1_Reproducible_Study.zip",
+      "bytes": 65301940,
+      "sha256": "f66dde022c775147328be676ac197cf23dae36dca1d705291d47fb8f0a6bcb1c",
+      "zip_crc": "PASS",
+      "zip_members": 2222,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_P0P1_Research_and_Reproduction.zip",
+      "bytes": 1563106,
+      "sha256": "fe7bed8aa4dc7ee61c192b44e48481174eb1dc48db381af5d490dcb574751266",
+      "zip_crc": "PASS",
+      "zip_members": 31,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "TRVB_P0_Novelty_Audit.zip",
+      "bytes": 379496,
+      "sha256": "b05ad4e2dd29a288ba9edb80a0d26fa09dee00ed3b83003751a9336ab253eb9d",
+      "zip_crc": "PASS",
+      "zip_members": 59,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_P0_P1_Reproducible_Package.zip",
+      "bytes": 79401822,
+      "sha256": "e7d53f4289391623a83ce1120c76b3fc14b7b00f385708cb2ced624ccc992dd9",
+      "zip_crc": "PASS",
+      "zip_members": 2437,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_P0_Research_Audit.zip",
+      "bytes": 16472530,
+      "sha256": "7e2e2950b8ad5d82f17c25f065c0f51ec77798f5ea653ed8d5fb087984dd8754",
+      "zip_crc": "PASS",
+      "zip_members": 929,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_P0_Research_Package.zip",
+      "bytes": 13951957,
+      "sha256": "bec34c37a16c28d55004710848b046af01e173b4ea5d9b118ed19eec4a5e0e64",
+      "zip_crc": "PASS",
+      "zip_members": 611,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_P1_Theory_Audit.zip",
+      "bytes": 2094240,
+      "sha256": "d5350f32b972e98a8e37da43fc5e270f3376c2a77aeea5e0c7de2fdb78ba03db",
+      "zip_crc": "PASS",
+      "zip_members": 217,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_R4_GZ_Diagnostic_Reports.zip",
+      "bytes": 3101431,
+      "sha256": "f864e337c1da24c91ef7bc2c849337bf63da988d293769400067c37537f0499c",
+      "zip_crc": "PASS",
+      "zip_members": 2,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_SIM01_Core_and_Report.zip",
+      "bytes": 1586471,
+      "sha256": "f11cbd37d796ca57c33bb25b06374db8c8aa30d50d930ee82851e4682f17661c",
+      "zip_crc": "PASS",
+      "zip_members": 156,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_SIM01_Raw_archived_nonlinear.zip",
+      "bytes": 6234888,
+      "sha256": "e16477fea3b1a2faafa818c3e844369f974bbe27e3904a57f15be9d6bea4618e",
+      "zip_crc": "PASS",
+      "zip_members": 109,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_SIM01_Raw_new_nearhover.zip",
+      "bytes": 8155453,
+      "sha256": "5c7c326ef1959f9d75656c61a988675e1c990db3565d45811cb24164b491ae3a",
+      "zip_crc": "PASS",
+      "zip_members": 109,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_SIM01_Raw_original_boundary_switch.zip",
+      "bytes": 6072176,
+      "sha256": "b6960235cb13f7f03ca1c9f05278dcd9cc4db657026999d8a77ebb4c3ab6c8e4",
+      "zip_crc": "PASS",
+      "zip_members": 199,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_SIM01_Raw_original_boundary_transfer_switch.zip",
+      "bytes": 9299152,
+      "sha256": "8541667d9a280284e2ab2ab5e594cb71c910894fc828f00bf933a9f6d6566f81",
+      "zip_crc": "PASS",
+      "zip_members": 163,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_SIM01_Raw_original_boundary_transfer_zero.zip",
+      "bytes": 9101467,
+      "sha256": "191d0644fe43dcb9a9e4fdd7db61d560741b49a78ee74e9dfca1afd8fad7b0f8",
+      "zip_crc": "PASS",
+      "zip_members": 163,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_SIM01_Raw_original_boundary_zero.zip",
+      "bytes": 5795934,
+      "sha256": "4cde8d2af87c15278cd076464b0e214e6d128705b8fba577eaaf127bf05de689",
+      "zip_crc": "PASS",
+      "zip_members": 199,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "TRVB_Theory01_Audit.zip",
+      "bytes": 6903889,
+      "sha256": "94d48fae6be3d65d0b788156e57e4c2b644bb667964db63d22c33f06e5ab86b0",
+      "zip_crc": "PASS",
+      "zip_members": 109,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_Theory02_R3_and_Reference.zip",
+      "bytes": 2335581,
+      "sha256": "c0e385ddec0cdd05f640d670ea17373202a3530052208bfc33bd3339059932af",
+      "zip_crc": "PASS",
+      "zip_members": 256,
+      "potential_secret_filenames": [],
+      "volume": "02_R12_supporting"
+    },
+    {
+      "name": "TRVB_Vector_Figures_TikZ_Python.zip",
+      "bytes": 1642913,
+      "sha256": "e0301c2d71742607f874e77d67bd66a185e89a7890e5ed341fc5b871c1820e65",
+      "zip_crc": "PASS",
+      "zip_members": 36,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "TRVB_R12_Evidence_and_Figure_Sources.zip",
+      "bytes": 9757386,
+      "sha256": "db99dc298bb3a126ec128115a8ed2f9af4b4540bd867bf9cc52a6a8835e92c9e",
+      "zip_crc": "PASS",
+      "zip_members": 70,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "TRVB_SIM01_Episode_Results.csv",
+      "bytes": 122072,
+      "sha256": "c984f0a9a8d79d7047ce4c1e64c3f8c5f9ba55d38e9dafeb17140a439132bfa9",
+      "zip_crc": "n/a",
+      "zip_members": null,
+      "potential_secret_filenames": [],
+      "volume": "03_SIM01_and_GZ"
+    },
+    {
+      "name": "audit.json",
+      "bytes": 739,
+      "sha256": "3a5820e9a9aca61a2d176be8456941b62877aaa426d83b65fd324f4dce7b336e",
+      "zip_crc": "n/a",
+      "zip_members": null,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "exact_results.json",
+      "bytes": 5540,
+      "sha256": "597a2f75b302cfc0f6a7e821d2be1a90841635b31a3f38f187a7759778faacbc",
+      "zip_crc": "n/a",
+      "zip_members": null,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "independent_audit.json",
+      "bytes": 525,
+      "sha256": "fece31f4b8ac87dc52cba9adb626c6a98197a1616eb77fa8e5d638d83ee5783b",
+      "zip_crc": "n/a",
+      "zip_members": null,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    },
+    {
+      "name": "scalar_exact.json",
+      "bytes": 36936,
+      "sha256": "1c9740062116762fcc7c839a761ab606415706f3042525049578f1fa01901b55",
+      "zip_crc": "n/a",
+      "zip_members": null,
+      "potential_secret_filenames": [],
+      "volume": "01_R12_core"
+    }
+  ],
+  "qualification_limits": [
+    "Zip CRC and SHA-256 are file integrity checks, not independent validation of every experiment.",
+    "Raw ULogs for the separate GZ-02/GZ-03 studies and any missing original upstream calibration records are not certified present.",
+    "Some study archives overlap or duplicate files; the original names are preserved.",
+    "User should review the release contents and anonymization before publishing a draft release on a public repository."
+  ]
+}
