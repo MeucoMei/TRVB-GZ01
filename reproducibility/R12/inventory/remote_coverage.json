@@ -1,8 +1,10 @@
 {
-  "scope": "65 original assets in recovered R12 archive. Twelve full research ZIPs were newly transferred and verified against original SHA-256 and Git blob hashes; three historical archive payloads now have all their Git blob hashes matching the original local archive bytes. Original text results counted separately. No experiment rerun.",
+  "scope": "65 recovered original asset names; direct ZIP and split ZIP records match original SHA-256 inventory and verified Git blob hashes. CG01G and RC-TMPC G3 are byte-identical; both original names are recoverable using the same Git objects. Historical files and original JSON/CSV retained. No experiments rerun.",
   "statuses": {
-    "pending_original_payload": 45,
-    "original_zip_uploaded_sha256_and_git_blob_verified": 12,
+    "pending_original_payload": 23,
+    "byte_identical_original_name_restored_from_verified_blobs": 1,
+    "original_zip_uploaded_sha256_and_git_blob_verified": 15,
+    "original_split_zip_sha256_and_all_git_blobs_verified": 18,
     "existing_archive_all_git_blobs_match_local_original": 3,
     "original_csv_uploaded_blob_verified": 1,
     "original_json_uploaded_blob_verified_in_initial_batch": 4
@@ -95,8 +97,12 @@
       "name": "CG01G_R3_Reproducible_Study.zip",
       "bytes": 8894482,
       "sha256": "13e6025850426738cf5435a192ec6f6aa1602e59d2f2b563b189f75f5189384d",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "byte_identical_original_name_restored_from_verified_blobs",
+      "repository_path": "archives/parts/CG01G_R3_Reproducible_Study.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01G_R3_Reproducible_Study.zip.json",
+      "part_count": 10,
+      "git_blob_matches": 10,
+      "identical_source_archive": "RC_TMPC_G3_Frozen_Input.zip"
     },
     {
       "name": "CG01MO_ClosedLoop_1.zip",
@@ -227,78 +233,109 @@
       "name": "RC_TMPC_G3_Frozen_Input.zip",
       "bytes": 8894482,
       "sha256": "13e6025850426738cf5435a192ec6f6aa1602e59d2f2b563b189f75f5189384d",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_G3_Frozen_Input.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_G3_Frozen_Input.zip.json",
+      "part_count": 10,
+      "git_blob_matches": 10
     },
     {
       "name": "RC_TMPC_New_AUTHOR.zip",
       "bytes": 4877804,
       "sha256": "d0dd6550d8dda1821a797c6151953d32b43f1c8aa09da526932c6cec2666bbed",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_New_AUTHOR.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_New_AUTHOR.zip.json",
+      "part_count": 5,
+      "git_blob_matches": 5
     },
     {
       "name": "RC_TMPC_New_RR.zip",
       "bytes": 7491825,
       "sha256": "5297f03537444dabc31a2bdcdffec39e679456195c00d7e7f6b19f85b508051a",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_New_RR.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_New_RR.zip.json",
+      "part_count": 8,
+      "git_blob_matches": 8
     },
     {
       "name": "RC_TMPC_Nominal_Headroom_Audit.zip",
       "bytes": 3145405,
       "sha256": "f43a1747849c926a3e81bf9f08df5c441619c90c5e131a9af22af23cebcbfd4b",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_Nominal_Headroom_Audit.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_Nominal_Headroom_Audit.zip.json",
+      "part_count": 4,
+      "git_blob_matches": 4
     },
     {
       "name": "RC_TMPC_Nonlinear_Regression_Audit.zip",
       "bytes": 3594865,
       "sha256": "443b0e85c24f46c808c8d906b7ff23ea82853f16cf5205b475578ab5abd1183e",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_Nonlinear_Regression_Audit.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_Nonlinear_Regression_Audit.zip.json",
+      "part_count": 4,
+      "git_blob_matches": 4
     },
     {
       "name": "RC_TMPC_Regression.zip",
       "bytes": 4405473,
       "sha256": "0ab291d920611c1936873ff7f89cee18417f190834571cb22c3886ee12706049",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_Regression.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_Regression.zip.json",
+      "part_count": 5,
+      "git_blob_matches": 5
     },
     {
       "name": "RC_TMPC_Trajectories_1.zip",
       "bytes": 6736723,
       "sha256": "62fae708f151fa67bee740cb8c07e8a88c79f0de68599d2a3304910f264ddbc4",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_Trajectories_1.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_Trajectories_1.zip.json",
+      "part_count": 7,
+      "git_blob_matches": 7
     },
     {
       "name": "RC_TMPC_Trajectories_2.zip",
       "bytes": 6594308,
       "sha256": "193f68b17e94ef0cd0e829463c6c9153343a97fac20bd0441db4a6d14bcdf20f",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_Trajectories_2.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_Trajectories_2.zip.json",
+      "part_count": 7,
+      "git_blob_matches": 7
     },
     {
       "name": "RC_TMPC_Trajectories_3.zip",
       "bytes": 3449976,
       "sha256": "ef2f8a8c2195ca8db37794d2ab6c029148ec32cd41dc0039c2838317ab6f9fc4",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_Trajectories_3.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_Trajectories_3.zip.json",
+      "part_count": 4,
+      "git_blob_matches": 4
     },
     {
       "name": "RC_TMPC_v1_Challenge_Records.zip",
       "bytes": 6132727,
       "sha256": "ce571badd8bbd50c91b835725e734039648d33413a83443b8002314f31d63acb",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/RC_TMPC_v1_Challenge_Records.zip.json",
+      "part_count": 7,
+      "git_blob_matches": 7
     },
     {
       "name": "RC_TMPC_v1_Followup_Core.zip",
       "bytes": 673851,
       "sha256": "9527e8d4c0d7973bf1f7f694d3ab36d90550163721a362ccc66bd9ce4617e79a",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/RC_TMPC_v1_Followup_Core.zip",
+      "git_blob_sha": "9d0deec5f3160974c209504f2bf6587a4e34dd59"
     },
     {
       "name": "TRVB_Boundary_ClosedLoop_Study.zip",
@@ -319,22 +356,27 @@
       "name": "TRVB_GZ01_Core.zip",
       "bytes": 700962,
       "sha256": "9a724eaf4084725e94eda6c50e8c2528ebb8e3831d522b942db8ec9e457733a5",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_GZ01_Core.zip",
+      "git_blob_sha": "eae89c1a41db0b603ee927a35526acaecd5e3ff5"
     },
     {
       "name": "TRVB_GZ01_Original_Recovery.zip",
       "bytes": 79077480,
       "sha256": "839aac5c11976dc62fc4bb51b1350aa678505cecf80facc8cf050cf1f999ef8e",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_GZ01_Original_Recovery.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_GZ01_Original_Recovery.zip.json",
+      "part_count": 81,
+      "git_blob_matches": 81
     },
     {
       "name": "TRVB_GZ01_Sample_Trajectories.zip",
       "bytes": 661168,
       "sha256": "dedc9233d4590e8f04847276e77587ec90a37dd32e4ded39ab683644b6e6aace",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_GZ01_Sample_Trajectories.zip",
+      "git_blob_sha": "0447368e6e6b9734373dd6341480cfc5d68c6e6c"
     },
     {
       "name": "TRVB_P0A_P0B_Research.zip",
@@ -399,8 +441,11 @@
       "name": "TRVB_R4_GZ_Diagnostic_Reports.zip",
       "bytes": 3101431,
       "sha256": "f864e337c1da24c91ef7bc2c849337bf63da988d293769400067c37537f0499c",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_R4_GZ_Diagnostic_Reports.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_R4_GZ_Diagnostic_Reports.zip.json",
+      "part_count": 4,
+      "git_blob_matches": 4
     },
     {
       "name": "TRVB_SIM01_Core_and_Report.zip",
@@ -414,43 +459,61 @@
       "name": "TRVB_SIM01_Raw_archived_nonlinear.zip",
       "bytes": 6234888,
       "sha256": "e16477fea3b1a2faafa818c3e844369f974bbe27e3904a57f15be9d6bea4618e",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_SIM01_Raw_archived_nonlinear.zip.json",
+      "part_count": 7,
+      "git_blob_matches": 7
     },
     {
       "name": "TRVB_SIM01_Raw_new_nearhover.zip",
       "bytes": 8155453,
       "sha256": "5c7c326ef1959f9d75656c61a988675e1c990db3565d45811cb24164b491ae3a",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_SIM01_Raw_new_nearhover.zip.json",
+      "part_count": 9,
+      "git_blob_matches": 9
     },
     {
       "name": "TRVB_SIM01_Raw_original_boundary_switch.zip",
       "bytes": 6072176,
       "sha256": "b6960235cb13f7f03ca1c9f05278dcd9cc4db657026999d8a77ebb4c3ab6c8e4",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_SIM01_Raw_original_boundary_switch.zip.json",
+      "part_count": 7,
+      "git_blob_matches": 7
     },
     {
       "name": "TRVB_SIM01_Raw_original_boundary_transfer_switch.zip",
       "bytes": 9299152,
       "sha256": "8541667d9a280284e2ab2ab5e594cb71c910894fc828f00bf933a9f6d6566f81",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_switch.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_SIM01_Raw_original_boundary_transfer_switch.zip.json",
+      "part_count": 10,
+      "git_blob_matches": 10
     },
     {
       "name": "TRVB_SIM01_Raw_original_boundary_transfer_zero.zip",
       "bytes": 9101467,
       "sha256": "191d0644fe43dcb9a9e4fdd7db61d560741b49a78ee74e9dfca1afd8fad7b0f8",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip.json",
+      "part_count": 10,
+      "git_blob_matches": 10
     },
     {
       "name": "TRVB_SIM01_Raw_original_boundary_zero.zip",
       "bytes": 5795934,
       "sha256": "4cde8d2af87c15278cd076464b0e214e6d128705b8fba577eaaf127bf05de689",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_SIM01_Raw_original_boundary_zero.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_SIM01_Raw_original_boundary_zero.zip.json",
+      "part_count": 6,
+      "git_blob_matches": 6
     },
     {
       "name": "TRVB_Theory01_Audit.zip",
@@ -563,5 +626,14 @@
       "bytes": 13511,
       "git_blob_sha": "4c2b43d6123e156be1fdcf2a89970c1c8eac3d50"
     }
-  ]
+  ],
+  "summary": {
+    "total_assets": 65,
+    "verified_assets": 42,
+    "pending_assets": 23,
+    "verified_original_bytes_by_name": 284196106,
+    "pending_original_bytes_by_name": 775493689,
+    "verified_payload_commit": "ce8de9b50fe1131ea24fad9d252f046a33b51086",
+    "verification_note": "Git tree entries were checked against local-derived Git blob hashes and byte counts; no full remote-clone restoration run in this session. Byte totals count archive names, including identical-source aliases."
+  }
 }
