@@ -1,9 +1,9 @@
 {
   "scope": "65 recovered original asset names; direct ZIP and split ZIP records match original SHA-256 inventory and verified Git blob hashes. CG01G and RC-TMPC G3 are byte-identical; both original names are recoverable using the same Git objects. Historical files and original JSON/CSV retained. No experiments rerun.",
   "statuses": {
-    "pending_original_payload": 12,
+    "pending_original_payload": 11,
     "byte_identical_original_name_restored_from_verified_blobs": 1,
-    "original_split_zip_sha256_and_all_git_blobs_verified": 28,
+    "original_split_zip_sha256_and_all_git_blobs_verified": 29,
     "original_zip_uploaded_sha256_and_git_blob_verified": 16,
     "existing_archive_all_git_blobs_match_local_original": 3,
     "original_csv_uploaded_blob_verified": 1,
@@ -557,8 +557,11 @@
       "name": "TRVB_Theory02_R3_and_Reference.zip",
       "bytes": 2335581,
       "sha256": "c0e385ddec0cdd05f640d670ea17373202a3530052208bfc33bd3339059932af",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/TRVB_Theory02_R3_and_Reference.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/TRVB_Theory02_R3_and_Reference.zip.json",
+      "part_count": 3,
+      "git_blob_matches": 3
     },
     {
       "name": "TRVB_Vector_Figures_TikZ_Python.zip",

@@ -1,0 +1,26 @@
+{
+  "name": "TRVB_Theory02_R3_and_Reference.zip",
+  "bytes": 2335581,
+  "sha256": "c0e385ddec0cdd05f640d670ea17373202a3530052208bfc33bd3339059932af",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_Theory02_R3_and_Reference.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "014db6aa1a5ad4e93a036a7eadf8344cfb2b7827c86db67fbd54f10510ba11f0",
+      "git_blob_sha": "23fef9aa38cf7f6912bf2301b8961f14ac0384fc"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory02_R3_and_Reference.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "2ee673230a6dba1382107ef6a08e8be35afafd9e6756a4d1ad84e26fdb33809f",
+      "git_blob_sha": "d2f6aa57f14d094d01d78bbe53df86a7fe69182f"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory02_R3_and_Reference.zip/part-002.bin",
+      "bytes": 369501,
+      "sha256": "cde51261254c86be98e4c02745898f43c0091f5a313a708feb6e26312fd2f84a",
+      "git_blob_sha": "98afca99e8095f7972c0de2a1a487b2487dbbe5d"
+    }
+  ]
+}
