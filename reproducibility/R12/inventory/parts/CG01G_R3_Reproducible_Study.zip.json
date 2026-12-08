@@ -1,0 +1,69 @@
+{
+  "name": "CG01G_R3_Reproducible_Study.zip",
+  "bytes": 8894482,
+  "sha256": "13e6025850426738cf5435a192ec6f6aa1602e59d2f2b563b189f75f5189384d",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "identical_source_archive": "RC_TMPC_G3_Frozen_Input.zip",
+  "parts": [
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "762cf628e88421ff6ee93eb618a152584b2c5562141f69bd1b9e80341c247d8a",
+      "git_blob_sha": "27fdd9040267343be04ab35d80b5156eb073a5a5"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "228acb1482f7d22c9a020b7767f73123f79ca6918878c2801e0e51ae07d19cfd",
+      "git_blob_sha": "0d9429762903c006d7de77212bb7c3d57b324da1"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "f4ac596a988a04ce61939ab0996e5ff238f13772eb73462c96cfb7c54942b9e5",
+      "git_blob_sha": "7ba11081b61b175d8eb3602b3ec84f5f8addf40a"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "61bfd00af6d61a73b3c571086f2b4b60a6533d6313ffd6e0b0ba314d47bd2f80",
+      "git_blob_sha": "ef051e23427a501784640ebe33723e2915050896"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "6c962946f3bb1a168af2881d104b65f30ac7d4bb4b74dc615fda5cbf69282d32",
+      "git_blob_sha": "549bd80dfd766e17a5289b7a3dde4d58c09ea79a"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "7c0b2e7fab75facc2fbd2ae7377103233b71ccfbacbe4da75d7fee6dbc8af4ef",
+      "git_blob_sha": "6d70b945678a58f338b11512fb58d889990a770a"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "75fe43e73b5e9326431cf459c7efe9363ee1d83533347bd954f526c5185b3c2c",
+      "git_blob_sha": "e5856e2bf7e9c2597bb3a1daa518a1a5519c867d"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "5d0e026ad544a542edc140b4d96058bb6c2915e53f75a65350456f4519ca2797",
+      "git_blob_sha": "1495556d7256c85ccf311561580ebd17a1d4977a"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-008.bin",
+      "bytes": 983040,
+      "sha256": "5226425834f6317f8164b725c0306cca591eba91f85a653d0c76bc2ebbba9c5c",
+      "git_blob_sha": "74cb8d46a27bf6ac699573e5fb87a2af8a2e4b19"
+    },
+    {
+      "path": "archives/parts/CG01G_R3_Reproducible_Study.zip/part-009.bin",
+      "bytes": 47122,
+      "sha256": "9b699f7a4058ed7d3d44348c884533c37f64915d4d445bae90607e8ee75abb00",
+      "git_blob_sha": "617d5a67d64255d573e43494b52409deeaed8d85"
+    }
+  ]
+}
