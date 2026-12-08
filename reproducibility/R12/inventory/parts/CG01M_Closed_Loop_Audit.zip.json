@@ -1,0 +1,62 @@
+{
+  "name": "CG01M_Closed_Loop_Audit.zip",
+  "bytes": 7890554,
+  "sha256": "3933fd664d11ffa88fc004b9dcfad0c3e8d890f0a10b642cac9a0dc35ef22ebf",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "57f54de82f76336c14abfb25f3c33755567d21f02e85987161c8d22ad2aa7afb",
+      "git_blob_sha": "c6ee7faf73415c4615933ca3eeeba3756d0bda7d"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "be559d00a92f8566777f6cbb0af70cb216207b321070ad3edb26b79e60cc3bfb",
+      "git_blob_sha": "d1d24134590460cc7835b7b55bd6a9c2e925f54b"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "841f7d8ca233f0fe29712eed4a6f573b01aaf5d55b4ed8ec66c9c0c76f0c3fd8",
+      "git_blob_sha": "3f82ef9f1ed59f54ae766bb37097cb68c8748d8c"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "de83895fae5f4e6a41af91f5ee072232b109e90c9558b25feaedeaf152aa5191",
+      "git_blob_sha": "e69e8e650beb6c77f8e379c42076a515470d0253"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "4bf18db8b12facec07bf76c390f39d8e6ca6aa7b14aa71dce1ecff4db7aa25af",
+      "git_blob_sha": "1cb9d2cbaba4f9badf0658b13bf9c60e00c0914d"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "5ee6b50c295078eb696496449dcdbee27094cfe1e6b80c7290a8c200dd48dd00",
+      "git_blob_sha": "32efa215cb629beb4529275d6dc15277b9283a93"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "a0f972f4abd863f52d23d57c7da84325d0b3499ac6208010d9a402a1f184fd4a",
+      "git_blob_sha": "c4fe5182c65d0f55fb0774077c50a2d6b5cfcc93"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "8e4e9ffaa94b1bf17338a336d9e7dac438fca14f5aacdac2f966dffe9c30b30d",
+      "git_blob_sha": "fb46a0574e261270236f70368d6c78fdbdfdea67"
+    },
+    {
+      "path": "archives/parts/CG01M_Closed_Loop_Audit.zip/part-008.bin",
+      "bytes": 26234,
+      "sha256": "38e54ce2c3577472653deab2e020015b09d788758678cacb1ab8a2e65db07ea3",
+      "git_blob_sha": "124bbcd4dfbbce720474fa92901fa5e028c640d0"
+    }
+  ]
+}

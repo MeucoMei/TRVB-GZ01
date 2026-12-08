@@ -1,0 +1,32 @@
+{
+  "name": "CG01MO_Corrected_and_Boundary_1.zip",
+  "bytes": 3388975,
+  "sha256": "53a1ed1797733ca2f1721815c00ca443a67f8f5d55b5866a2ccb490c83962730",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01MO_Corrected_and_Boundary_1.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "cf66c5a4bba4ede21509e7b12e50dd86b95de17b3fca7c07360214e620913c00",
+      "git_blob_sha": "0f5a29ead2aa55e780f46a66f6a9de902140b723"
+    },
+    {
+      "path": "archives/parts/CG01MO_Corrected_and_Boundary_1.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "56ce323d6cb9d4529900c39c26cd5fe247cf7557e7b8c971b7fba37b938b8651",
+      "git_blob_sha": "69dd7d22d54cef5a6e55f8ef19646752429b2421"
+    },
+    {
+      "path": "archives/parts/CG01MO_Corrected_and_Boundary_1.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "2fa3c283b133a4ff44998446a241b09e866cbf238a2994d9ac7b4a51d6f0caf5",
+      "git_blob_sha": "77041a11cd61851f513007e1799666ea292425ad"
+    },
+    {
+      "path": "archives/parts/CG01MO_Corrected_and_Boundary_1.zip/part-003.bin",
+      "bytes": 439855,
+      "sha256": "8b377cafc837fe207c9b7685924889d7c00e64e26f4ef1853b3b15fa69c64a1b",
+      "git_blob_sha": "0d7141e1bdcbd3e7cc5f2e9acf2e743c04dd8365"
+    }
+  ]
+}

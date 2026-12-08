@@ -1,0 +1,62 @@
+{
+  "name": "CG01MO_ClosedLoop_1.zip",
+  "bytes": 8425166,
+  "sha256": "bb264ba8384bf2ab034bef7cc5e6ade4ec3a8d94979f4e23f9bcb8f383dae3f6",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "c11154adf71ae39e862f7d6869e991322d7b200943772edc85348b7616c3e3b7",
+      "git_blob_sha": "bbeff6c52a00fe51bf78ba9495eb5d995f931522"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "033de3b1324366ff230fe2b982270beaf12145d09b2536709f11776a414ae6d8",
+      "git_blob_sha": "bb170d0575ca58d9e20e9214783d7f166f443910"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "40a41f30570ae9d5dc62e6301afcc3df7db55c7f1579a18289b8ba3a2ceaac81",
+      "git_blob_sha": "cee715bc83588c4312a9eba796958992d5a4f813"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "a9d9b460d4b48103daacda18ab595fe0790b2264d3d99ae49f0266bbffab0060",
+      "git_blob_sha": "89988c2e7aad9beb168528a90f318f6bae3123bb"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "62fc9e4aa38ca503cd9248104546348761158ddd703b26803bfd55325ccfc2a4",
+      "git_blob_sha": "8803a4eb150a8b4ab593b268142bd82569f75713"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "990a63f363411cdb745d8849946533437169fe191f3acad2ed4c28b0e45b7aa1",
+      "git_blob_sha": "8f1a4ddb06a906d8ea2132ab3edaf33ef5661f0c"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "0616e72972cc24ab644d39fc58c616379c714b2bd938307e7ca6d182c3774be7",
+      "git_blob_sha": "b98d42bd048fab9a801bed477f0cc161c0cdd988"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "2fc484d1428d0ef31bbc2d31dfe2cc2c045342d8cf83a6db2bb2cb72f5770b01",
+      "git_blob_sha": "00b909c55c2303114f03c253ed4dd01ed99ebb92"
+    },
+    {
+      "path": "archives/parts/CG01MO_ClosedLoop_1.zip/part-008.bin",
+      "bytes": 560846,
+      "sha256": "d03f392adfa2b63bb45831dc16c846c33995c6daa18160249efa67944271d880",
+      "git_blob_sha": "133f6f7b81b2a7add1e724e38c53a721fbc1937e"
+    }
+  ]
+}
