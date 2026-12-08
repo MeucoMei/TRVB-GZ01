@@ -1,0 +1,56 @@
+{
+  "name": "CG01MO_R1_Retained_2.zip",
+  "bytes": 7388712,
+  "sha256": "cb604a446cdda92129b6e1c5847a43e3542e3cc53dfa483c9465689c0d6aa789",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "27820d0c86305329091b8ecc15468bfa67ed0435d38f2a4726f9fa3344d199d0",
+      "git_blob_sha": "4583e438218a24483843f607528678b1da1b3cf2"
+    },
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "cbf568d6da33f48aadfd550a1b5d4958cc80f597e0d5299c98fcfb94fb29b92d",
+      "git_blob_sha": "f8eb64628b09173627db17aa3a881f987f35c8bd"
+    },
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "32ca69cbcb800269394414f2e5dd6dad1a25e1a50bd9b8926da083d92c33e34e",
+      "git_blob_sha": "58204e28be9eb4b70e10cb354b5ca4dcb72ba789"
+    },
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "6cb813e0446448a9406763aaa0364a3fd309827b34d4ed9bc2bf9d9a95b146f7",
+      "git_blob_sha": "4d58d99434c11e22edb3c5e8e6aca29f1ef53d16"
+    },
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "a1c5f9a55d200003196f7941057ab92ccb3e02822225dd8f4b1f1949cc50a494",
+      "git_blob_sha": "0b0b20f7d93aba60a682a754cba815b6b559622a"
+    },
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "565f02014fa8ef509c36461a55eaa2e5af8acf84fc6250641780553d50266c3a",
+      "git_blob_sha": "5598687d7c3714ca170f03bfe8825ea31fee761a"
+    },
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "85157fbbca343454cc010e486a1750c51ff574ae29105d7fbfe8757fda5b53a2",
+      "git_blob_sha": "fcf5ec57cd8ab39c53bbe6bb4fbadf3ebc3e2014"
+    },
+    {
+      "path": "archives/parts/CG01MO_R1_Retained_2.zip/part-007.bin",
+      "bytes": 507432,
+      "sha256": "5a501e3099386e04ca7c2d9f689a1aea77b25bff24f3c6e6f2174992a86ba215",
+      "git_blob_sha": "e5c778ce1a6b2b45e6c96f2068ece3ef1e8574f3"
+    }
+  ]
+}
