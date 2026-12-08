@@ -1,0 +1,110 @@
+{
+  "name": "TRVB_P0_Research_Audit.zip",
+  "bytes": 16472530,
+  "sha256": "7e2e2950b8ad5d82f17c25f065c0f51ec77798f5ea653ed8d5fb087984dd8754",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "a27aa5613c149640bb0fcc25ba7f242e86d6a869db53c35357ff5cdecbb48c3b",
+      "git_blob_sha": "dbc9fac4079d950c1408ad158a78e0827a1dec5b"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "cf87fc8f16525ce36f3b9e1d2749fc04d9cc2b174dfbc33977599adbf58584f3",
+      "git_blob_sha": "be8a4ae13220a6522ef5e790c513fecfe8367199"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "831fe1c9ee8756ddd92e372db1119f6395174ed0c1cd0553a1118f203f40a02a",
+      "git_blob_sha": "17d80ab86a811da8ebecaf7e34efca9842c9a26a"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "0dea36ed111fdc92d3db4dbc7879418d93643360c532583aa00125a30432b9d0",
+      "git_blob_sha": "a03b50747b892bf1e4f2d388eaf10131e1ee4bfd"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "62fad3b7f3700d253993e42ccaf7bc4de9064a2b2b2d91fed18d5782a694900e",
+      "git_blob_sha": "2f6884eea30c27ad7f2488f0e2ebad2291046047"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "03bc4ccdc9394effc612a54d0ece5254c31024dd8c6c80b6bc5f838ca606febd",
+      "git_blob_sha": "216a624b381d5bf4fe553e8ed603632c50191bb9"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "d5d0c861a3fe640145b1416b8a9333caec01436c8c777bbdf5cc49458bdea0a0",
+      "git_blob_sha": "897dc122271d6838a70db36be0c06be133759874"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "2f18d1541ae9cf733463b2c439e52f0db6a52ff91386ff1dd2163384812cfe53",
+      "git_blob_sha": "77cedc8a0b9ed83b5143dd4f35bcfc2b3aaac21e"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-008.bin",
+      "bytes": 983040,
+      "sha256": "6e08cf647723c77848b5f28a384b0f12742e928d673da880e2a3af294d675269",
+      "git_blob_sha": "9cea724638c097ac38014e42af297658efa149a7"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-009.bin",
+      "bytes": 983040,
+      "sha256": "469ef1405cde33d054a3f0f2e993974d6c2ee14dcdb3fe1d8dd4c97708a0684e",
+      "git_blob_sha": "1764f29444ca050a5b0b3db50a18d97564b258f0"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-010.bin",
+      "bytes": 983040,
+      "sha256": "d8279360885b0e0b1ca7bea782f0435c4afcba4e20ac95bbefb28e2ec415770c",
+      "git_blob_sha": "b354850df2e25007fe9169ac95cbb773848ebdcc"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-011.bin",
+      "bytes": 983040,
+      "sha256": "6edb0f3b5099f541d94cfc588b37f9bc3dc03318db95e6659326640c35a232c3",
+      "git_blob_sha": "c78acabae857e2f7e4aa98be128fb8482ab00da1"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-012.bin",
+      "bytes": 983040,
+      "sha256": "316265ba2532fe96032eab1b0471147b63486ee558277835952ba7121602e88e",
+      "git_blob_sha": "92a477aa09810efb8d8b719ef5d119db2375b6bc"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-013.bin",
+      "bytes": 983040,
+      "sha256": "ed8efca29b53e03287eb636b7ad03fac8bf38896f76f83e6c2cf34a5444ca73f",
+      "git_blob_sha": "f059f3c551c93abd426c708531b9550be7dc4b71"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-014.bin",
+      "bytes": 983040,
+      "sha256": "c60f0489d5936d231243a28e839da303565df0c5bae2ea1a797a428a8a77996e",
+      "git_blob_sha": "3d4558261469aa77fcb04e1d18d1a9a681afeb11"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-015.bin",
+      "bytes": 983040,
+      "sha256": "d01cb5bb05e7bae056cfb400ca4de4137884efbd8a4005c5b5f142028de00675",
+      "git_blob_sha": "c8d0f83df839a6e2eec12bbc473e13a82ecfecbd"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Audit.zip/part-016.bin",
+      "bytes": 743890,
+      "sha256": "9a28e1869beda640ceb4b5daab5bdba49df09771846c69811669bc3a0fda0af0",
+      "git_blob_sha": "8c795e8e4b4e46144e2c1f6134a9ff87aa2fd8d1"
+    }
+  ]
+}
