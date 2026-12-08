@@ -1,0 +1,26 @@
+{
+  "name": "CG01MO_Historical_R2_3.zip",
+  "bytes": 2065667,
+  "sha256": "7113b106bfde712f2e987b91df5c8029b451cb0db18fad869e70239936e5802c",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01MO_Historical_R2_3.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "eee6ca78f27a5b933fd5c6fd59fd82f68711a57ea6414848c59ca809af0c6682",
+      "git_blob_sha": "325e98f8539c47f8e3935617fa5fa66b82df87d4"
+    },
+    {
+      "path": "archives/parts/CG01MO_Historical_R2_3.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "59073bf59c7ccbed5327ee8cad9408ef8abc66afd508140abb3b66680b1da9b7",
+      "git_blob_sha": "25e97846387c187c21aab983b7c90149d0cbac1e"
+    },
+    {
+      "path": "archives/parts/CG01MO_Historical_R2_3.zip/part-002.bin",
+      "bytes": 99587,
+      "sha256": "bf1313d65622a244567dd30aea39d7e8028f706d285c5733a3b92589ed9d3444",
+      "git_blob_sha": "aaea546292cd5d608e392ed7271af3907bfb8d2c"
+    }
+  ]
+}
