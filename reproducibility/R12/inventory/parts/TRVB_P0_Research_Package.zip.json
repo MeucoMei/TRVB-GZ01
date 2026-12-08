@@ -1,0 +1,98 @@
+{
+  "name": "TRVB_P0_Research_Package.zip",
+  "bytes": 13951957,
+  "sha256": "bec34c37a16c28d55004710848b046af01e173b4ea5d9b118ed19eec4a5e0e64",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "935b6bf63f595fe9936500208be64d0d6f7126281ffa55123490f91c3927ff63",
+      "git_blob_sha": "2b8e6ee0cc9e1eef310335974e1185c4e8b22475"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "b75c9692a036312558c1ddbed1f16faa23c730702ac0d2827f454d0164b0d34e",
+      "git_blob_sha": "9b2ac65f78ecf348ded3811a6621780e2c62d99f"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "50f27bdd37a62873dc063cbf7729a7866159eaf5a8321834c53409c3e30129bc",
+      "git_blob_sha": "fc4764db5967167cd2e55c5a20e5dc4045089d95"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "e4f41536731e9c0b3e744f0207b561ba21679eba5326dee18e99c66c9dd8d0f8",
+      "git_blob_sha": "014e6c3b0be444fe91eb8d23f9a2ba58c11d9c64"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "3bdc77021c9aea458232da6b7e4e877b66b6983cbae66996fac3e55e9f328ff5",
+      "git_blob_sha": "c9b390a7eaafd2180b35f16897411881433ddcb8"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "cce9d237af0a318c037c839027ea5551c5cf521f3f6632c02d5529f982492279",
+      "git_blob_sha": "433fb22a837e8f47c6ffced9e29ab65185e04909"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "97d17de6c715dc79e3e7d48f0a28ac81b509c5fe1598f8191a687e4b9edcbab8",
+      "git_blob_sha": "73bf011abd6b3721f6af46b215addcaa0ca7d45b"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "dec52376e8cdd3e6ec342570ddb40c01ced487ca4ad21cfe57869849fb67505f",
+      "git_blob_sha": "e39cbed663a5d691329deddf1378bb74bcf7978b"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-008.bin",
+      "bytes": 983040,
+      "sha256": "5a427818c1a8cc2514cda4840c3a605e9737d9a4991306e7f70de656047ee634",
+      "git_blob_sha": "cfe9a1cd430e4ba1dc8f5eafa4ab4f0dce39fb0a"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-009.bin",
+      "bytes": 983040,
+      "sha256": "8a31810922e29d3403d1070d7232a9bba69070ab90471316dc2cf4056e14fa01",
+      "git_blob_sha": "831230ee7b1285dcdbbceee84323eb43deb62030"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-010.bin",
+      "bytes": 983040,
+      "sha256": "70a27416b7c5e575d4d4af2ad4f73747047e327a816c75d8771184b9ccaf4510",
+      "git_blob_sha": "b18d5ed30ba3683a6a9813e255e9435954984872"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-011.bin",
+      "bytes": 983040,
+      "sha256": "6b6e88a5ecca5f99e974f54be5d1159572c0aef427fdbf1c4a084e6456931206",
+      "git_blob_sha": "243a9297edac1aa4796a841e0b9fcd7d23fc8130"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-012.bin",
+      "bytes": 983040,
+      "sha256": "c1aa1fee9fbeba9580af086bdefd23ece97da75e2942f0eefd59ddce7e558241",
+      "git_blob_sha": "2947e81c8e2e69ae42b0df068586d3177b38f5f4"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-013.bin",
+      "bytes": 983040,
+      "sha256": "21d169b5e05ad93c1f0bafb7224a8fd87fd3c8945e81a45ebd88a946e80f1e9c",
+      "git_blob_sha": "028de2d0508bf3f6cbb0484771f05f940ed110de"
+    },
+    {
+      "path": "archives/parts/TRVB_P0_Research_Package.zip/part-014.bin",
+      "bytes": 189397,
+      "sha256": "c4e3a478d5cec21f869ca59541728b772108c0c08e9bed2de8c9bf742b17bb35",
+      "git_blob_sha": "3ea2169d74655edf7673d7a6b98fbd30f124977e"
+    }
+  ]
+}
