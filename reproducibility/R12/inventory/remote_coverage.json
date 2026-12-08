@@ -1,10 +1,10 @@
 {
   "scope": "65 recovered original asset names; direct ZIP and split ZIP records match original SHA-256 inventory and verified Git blob hashes. CG01G and RC-TMPC G3 are byte-identical; both original names are recoverable using the same Git objects. Historical files and original JSON/CSV retained. No experiments rerun.",
   "statuses": {
-    "pending_original_payload": 23,
+    "pending_original_payload": 12,
     "byte_identical_original_name_restored_from_verified_blobs": 1,
-    "original_zip_uploaded_sha256_and_git_blob_verified": 15,
-    "original_split_zip_sha256_and_all_git_blobs_verified": 18,
+    "original_split_zip_sha256_and_all_git_blobs_verified": 28,
+    "original_zip_uploaded_sha256_and_git_blob_verified": 16,
     "existing_archive_all_git_blobs_match_local_original": 3,
     "original_csv_uploaded_blob_verified": 1,
     "original_json_uploaded_blob_verified_in_initial_batch": 4
@@ -108,78 +108,109 @@
       "name": "CG01MO_ClosedLoop_1.zip",
       "bytes": 8425166,
       "sha256": "bb264ba8384bf2ab034bef7cc5e6ade4ec3a8d94979f4e23f9bcb8f383dae3f6",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_ClosedLoop_1.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_ClosedLoop_1.zip.json",
+      "part_count": 9,
+      "git_blob_matches": 9
     },
     {
       "name": "CG01MO_Core.zip",
       "bytes": 2410285,
       "sha256": "a8dc985cdfa86895329276c1ded5259a1eb0ab5152cd9cae920468f733d0ba6e",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_Core.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_Core.zip.json",
+      "part_count": 3,
+      "git_blob_matches": 3
     },
     {
       "name": "CG01MO_Corrected_and_Boundary_1.zip",
       "bytes": 3388975,
       "sha256": "53a1ed1797733ca2f1721815c00ca443a67f8f5d55b5866a2ccb490c83962730",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_Corrected_and_Boundary_1.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_Corrected_and_Boundary_1.zip.json",
+      "part_count": 4,
+      "git_blob_matches": 4
     },
     {
       "name": "CG01MO_Generalization_Audit.zip",
       "bytes": 319573,
       "sha256": "d0b6710e1b6a95d632d6bc08c025add64a1099b6e258da9f219f9e8f2d829cc0",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/CG01MO_Generalization_Audit.zip",
+      "git_blob_sha": "24372292561f0bef7c6e66a1b2e4e891e8bb33ef"
     },
     {
       "name": "CG01MO_Historical_R2_1.zip",
       "bytes": 7482787,
       "sha256": "02dd175e3cb7482a27d9ec6a834d6b3cfb19d55d41a88be09c762f3c7bd7dd70",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_Historical_R2_1.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_Historical_R2_1.zip.json",
+      "part_count": 8,
+      "git_blob_matches": 8
     },
     {
       "name": "CG01MO_Historical_R2_2.zip",
       "bytes": 7296954,
       "sha256": "57d594ff7004cdce77e844b5dedcd66985ceef6b19b51126fc064b1439420cb4",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_Historical_R2_2.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_Historical_R2_2.zip.json",
+      "part_count": 8,
+      "git_blob_matches": 8
     },
     {
       "name": "CG01MO_Historical_R2_3.zip",
       "bytes": 2065667,
       "sha256": "7113b106bfde712f2e987b91df5c8029b451cb0db18fad869e70239936e5802c",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_Historical_R2_3.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_Historical_R2_3.zip.json",
+      "part_count": 3,
+      "git_blob_matches": 3
     },
     {
       "name": "CG01MO_R1_Retained_1.zip",
       "bytes": 7185362,
       "sha256": "c65920c308bb16e714bf9296e5afecaeffabbe9fe7456a708b56b9504bf875f7",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_R1_Retained_1.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_R1_Retained_1.zip.json",
+      "part_count": 8,
+      "git_blob_matches": 8
     },
     {
       "name": "CG01MO_R1_Retained_2.zip",
       "bytes": 7388712,
       "sha256": "cb604a446cdda92129b6e1c5847a43e3542e3cc53dfa483c9465689c0d6aa789",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01MO_R1_Retained_2.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01MO_R1_Retained_2.zip.json",
+      "part_count": 8,
+      "git_blob_matches": 8
     },
     {
       "name": "CG01M_Closed_Loop_Audit.zip",
       "bytes": 7890554,
       "sha256": "3933fd664d11ffa88fc004b9dcfad0c3e8d890f0a10b642cac9a0dc35ef22ebf",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01M_Closed_Loop_Audit.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01M_Closed_Loop_Audit.zip.json",
+      "part_count": 9,
+      "git_blob_matches": 9
     },
     {
       "name": "CG01M_Same_State_Audit.zip",
       "bytes": 4547098,
       "sha256": "cdcb2e5f9ac621a19b66e39ad731900fcb749107d7868ee1407d516c6009c7b4",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01M_Same_State_Audit.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01M_Same_State_Audit.zip.json",
+      "part_count": 5,
+      "git_blob_matches": 5
     },
     {
       "name": "R12A_Objective_Classification_Study.zip",
@@ -629,11 +660,11 @@
   ],
   "summary": {
     "total_assets": 65,
-    "verified_assets": 42,
-    "pending_assets": 23,
-    "verified_original_bytes_by_name": 284196106,
-    "pending_original_bytes_by_name": 775493689,
-    "verified_payload_commit": "ce8de9b50fe1131ea24fad9d252f046a33b51086",
+    "verified_assets": 53,
+    "pending_assets": 12,
+    "verified_original_bytes_by_name": 342597239,
+    "pending_original_bytes_by_name": 717092556,
+    "verified_payload_commit": "ec110ab2b953b720e61aef0b5bed91023f0b71c7",
     "verification_note": "Git tree entries were checked against local-derived Git blob hashes and byte counts; no full remote-clone restoration run in this session. Byte totals count archive names, including identical-source aliases."
   }
 }
