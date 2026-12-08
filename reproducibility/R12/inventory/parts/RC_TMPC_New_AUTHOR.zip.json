@@ -1,0 +1,38 @@
+{
+  "name": "RC_TMPC_New_AUTHOR.zip",
+  "bytes": 4877804,
+  "sha256": "d0dd6550d8dda1821a797c6151953d32b43f1c8aa09da526932c6cec2666bbed",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_New_AUTHOR.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "06e6ec5bda5eb3d9f1b00676d87e13eb64a54b755e077a9772ce894a691b09b4",
+      "git_blob_sha": "6ac61d86d2d4b1b0966496f1baf976d7f6c64301"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_AUTHOR.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "47b04c764f4065536661c81c3f1b024a3615b1940938e695c79a88b05d064d2f",
+      "git_blob_sha": "73abb4298f4f9f9d598bcc8530ece13dc873a09b"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_AUTHOR.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "e556d2c16373ba0680957798894bc0e8a541d1b320503ae9c05b4708d53bc770",
+      "git_blob_sha": "775a5e7197b063ddb5b246e33f4eddbc651ca901"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_AUTHOR.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "c3a6c44a2b93e56b77e562ecc36e6809f346e35e26f4369572a807dc9e063f70",
+      "git_blob_sha": "c095082976640fabce654329b98c1494babe6ceb"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_AUTHOR.zip/part-004.bin",
+      "bytes": 945644,
+      "sha256": "ce6ccb8d8610f5d1bfd5d650137e64c2c090f5364a3dce8226589beae9e2bfb9",
+      "git_blob_sha": "3c0b847471a4e4799e064b9f557a9ed3c53799b2"
+    }
+  ]
+}

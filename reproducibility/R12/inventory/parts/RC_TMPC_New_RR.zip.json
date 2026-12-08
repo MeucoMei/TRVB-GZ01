@@ -1,0 +1,56 @@
+{
+  "name": "RC_TMPC_New_RR.zip",
+  "bytes": 7491825,
+  "sha256": "5297f03537444dabc31a2bdcdffec39e679456195c00d7e7f6b19f85b508051a",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "8b37638678c786d59e9ace9e97e35f23896c4dfda63287c1147ddbfb697d84e1",
+      "git_blob_sha": "8e9338126044842f99d112ef759a4611283d57a4"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "2269b6b1f21e90ebbffba928b30de9adc97632ccb2cd024e9b90eb01443974ef",
+      "git_blob_sha": "c65ba9271fca5db77fe6d9541ae34421dd923917"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "1bf19581419baf9282f3bbb10586394b38ce7d5149f66e8c551ba91871b58f45",
+      "git_blob_sha": "41d9e91f9f6352176afa1f510afe4c4332e68b59"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "e71c4b386e7b8bf379d3e6480e37a8191fbb88522e43b02b11beb69d5a7ddcc7",
+      "git_blob_sha": "2e323d76751cc941c5c9fc8f2ec5ce7893768f52"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "8966c515d63b519c59849e80969c5ac6c4b62eb8a740a181b8dbfd25ca8aa0e3",
+      "git_blob_sha": "54944df0c9d5778c105be9457b15c5ce7ddcf0c9"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "53b7e02d9c95da07307ed64c6c21c0b27425820851a6239ce2f438621e5da0d3",
+      "git_blob_sha": "9dbd062475382e36ee9abe2409f4d6513b1c52eb"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "7ba14f6a8c713abbf64e9ac15f6818ea3a884a2f5bd03585ff96a01847ddc0fb",
+      "git_blob_sha": "a30a85d6b436caa85d798954219dbd2365f1245f"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_New_RR.zip/part-007.bin",
+      "bytes": 610545,
+      "sha256": "4b3145ee3e90879d83532fcd1fa100822199ce741f1ba68d0ea14e0de4f6b890",
+      "git_blob_sha": "e016c45a699ec980f20ef15d8bd5c767ed2b70ba"
+    }
+  ]
+}

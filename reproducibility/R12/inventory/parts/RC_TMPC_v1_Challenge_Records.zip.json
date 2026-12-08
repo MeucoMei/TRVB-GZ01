@@ -1,0 +1,50 @@
+{
+  "name": "RC_TMPC_v1_Challenge_Records.zip",
+  "bytes": 6132727,
+  "sha256": "ce571badd8bbd50c91b835725e734039648d33413a83443b8002314f31d63acb",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "59f900e461ba276d5508bc31803178241f38c5da8ba881dd5e0100153a85dec6",
+      "git_blob_sha": "eb6ad836afaa021fdf2a277ba27508628522ee75"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "ff984002d04bd70a5e2c75446695133359a559612198d09d6db67913cbbf7204",
+      "git_blob_sha": "5bc4ff63179dd0b0e62259d0712d5d2056dcaae6"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "b73b6610400a44055bc72bd7883863a67c0d305b37995d295b3f7bb6772950aa",
+      "git_blob_sha": "ab9e41ae6ef17aedf0d68060445b836dc7fd6d05"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "13c5b79462b4dcef36b374b925606246541013b94f17d3469dfa2c6b16f29121",
+      "git_blob_sha": "8b11217014d460d52fe832ca7fd40194801e6af2"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "d535301ecde191ee25a087c358781bde6a99de5c4b1999522571610e54a3a27a",
+      "git_blob_sha": "021e9c89dfe88bcdbb2fb6ac8d6da0c94559a8cc"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "d0469f9de48090a2303ff0bcf3fdbadcd9da2c4a7caf25847b64953b10e94631",
+      "git_blob_sha": "c5a717c79fad887170676fc86212164a2b9c1826"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_v1_Challenge_Records.zip/part-006.bin",
+      "bytes": 234487,
+      "sha256": "dc70f80013cc85e159cb133ac6cbdbccf12cef5ed3e3d93af27f0bf03429819e",
+      "git_blob_sha": "c28fa45d23e9aeddf28a469320f0c0b2180a4a6d"
+    }
+  ]
+}
