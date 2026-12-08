@@ -1,0 +1,56 @@
+{
+  "name": "TRVB_Theory01_Audit.zip",
+  "bytes": 6903889,
+  "sha256": "94d48fae6be3d65d0b788156e57e4c2b644bb667964db63d22c33f06e5ab86b0",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "094caa5a23f604cdff4aab034a066b239a057cd1f34352ecc448415156dd31f0",
+      "git_blob_sha": "cb6793b248985abc9337af9f4e83b114f63474e5"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "f023ab383c5ae73a791968121f9f89618a09c1c611814ec739b039c50314ae68",
+      "git_blob_sha": "6b98bd4ac3802968f55796eadcf7cbeba14c3883"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "322e81b93b061c983fad63ffc50f1eb5a6882a41d1eb2aaa594d23bc72b2ff61",
+      "git_blob_sha": "13423a44ebefca2cbe7e9a5ab837f6d2cf49c0d8"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "50fb1db868b7edf519d677f4d5dc9e4bb4c03e7d2c8a5695546d4ef0859b3558",
+      "git_blob_sha": "a3811efb3ecf3bbba1aa60e821cb24d2dbd17f31"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "0ea9f43dea63e28dd30a78a6d916d1e2ed5b044ef72a96555990dca7cb6f8153",
+      "git_blob_sha": "3e6d5013a38fcf79c545a5223cf237fef4f8fe4a"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "7bc9fbac4af828433377fd08d85457d46cdc7302e6060dee5704a574ae648522",
+      "git_blob_sha": "600e49fdf74cce3e814512c070aef67fdfc6dabb"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "b3d221028962ffd4258c57aadef39a10ddd8c10d15eff1525b2e44b071864813",
+      "git_blob_sha": "2a8ec7a6e80b75e5e5a6944ab21ab19c4a0cd73c"
+    },
+    {
+      "path": "archives/parts/TRVB_Theory01_Audit.zip/part-007.bin",
+      "bytes": 22609,
+      "sha256": "3f6a51f4520b41a06725a824a2716f58ecf80ad97d0ce0288acb52dc0fb07d2d",
+      "git_blob_sha": "7d9bc220ce648613766d0dd5b5296ca6c58171ea"
+    }
+  ]
+}
