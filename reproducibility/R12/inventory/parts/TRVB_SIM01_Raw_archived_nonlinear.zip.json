@@ -1,0 +1,51 @@
+{
+  "name": "TRVB_SIM01_Raw_archived_nonlinear.zip",
+  "bytes": 6234888,
+  "sha256": "e16477fea3b1a2faafa818c3e844369f974bbe27e3904a57f15be9d6bea4618e",
+  "git_blob_sha": "e7f36f9a1be9a2a9346d561d76d31e34bcdc0e02",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "4a0590e843e49024d43521a58ccd24fc499dffb6107c26bfb5edbdc9ed62f9ca",
+      "git_blob_sha": "fc7f159bd12f99690f3cc60557fffd24a901f8c6"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "6d1960d2194d1be3f83d76333fda786a729783f6f879c221ca12894ae47bea2e",
+      "git_blob_sha": "0ca123b9bd511b9732f9bd7a7d8e8279122113b0"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "3cb80649e024fb1bd6c24f8bbb6459c683e0768cdd3cfd4acaaf442ed149dfd5",
+      "git_blob_sha": "3f50c6719b3092f2a1d0e37cc98ff419c141e1c9"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "d311f77d5d4e32897b0c47d8e0ac2d13785e4c96e7e18631ac1915d7cc6d893b",
+      "git_blob_sha": "e80b1ef43270a8e4cf1dc391da912196192dcbbe"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "4ffa4531367c8dc5c627e8b5313f305c5c42720a2e5d05df35bbe5ac33e22fc0",
+      "git_blob_sha": "e5d4c30ca7a8d1b13733c5f30e24352a7813b7fd"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "04abcc4b403b09c50a415ee1a8ddaec96344ea73430abed793b4afd7f4101328",
+      "git_blob_sha": "6008e0c9bf0e3cef8b720b79809090d8d99f90a2"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_archived_nonlinear.zip/part-006.bin",
+      "bytes": 336648,
+      "sha256": "16abb63e3083820cbe7587f8213f20f50769ab240ff1373eb4eb2b1e3876195a",
+      "git_blob_sha": "ef6eb9f202b2db12cdddc3d15b5446e94b5283b2"
+    }
+  ]
+}

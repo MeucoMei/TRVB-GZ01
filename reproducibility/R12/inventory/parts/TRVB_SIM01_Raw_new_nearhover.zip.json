@@ -1,0 +1,63 @@
+{
+  "name": "TRVB_SIM01_Raw_new_nearhover.zip",
+  "bytes": 8155453,
+  "sha256": "5c7c326ef1959f9d75656c61a988675e1c990db3565d45811cb24164b491ae3a",
+  "git_blob_sha": "7d8e44d52654b81032cbc9c2de46c475fa6ad20a",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "63be3b0bd3c1a3c53dc3fd360e4089e73f40d19e952d59a80570c05d3f425dfd",
+      "git_blob_sha": "d5a0c475c1253e2520564bb0feb4fcc6328d58c0"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "a942de50a5a0537a09f59279959f4da2beda812719aba23fb9bce84a7dece37f",
+      "git_blob_sha": "eadac7ec4cfa2c0d8b4c1b3da24edc8172d5d358"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "1f4efb7c19fab938e12b70356e96d4acd0399ab53185067ef6cce96f2c80e355",
+      "git_blob_sha": "f9e7243cc87e1bb5c2d2ab87f3fb67f3f499c8d9"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "3baf428f878510b46200fd1bd366b7d58433346715843938e5ee57e1c97f5ed5",
+      "git_blob_sha": "f50bf67f8e58294de84d91bc74130972a5a6bdc4"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "900f46bcd55e2140b811964d733c9e19f7ae6ac56b53df3858c6f8058b3f26d7",
+      "git_blob_sha": "4d0f1ae94f0dd91e1137c94b8687a27b9f69748e"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "a1d02e289d2703f8a73ff1f0a5ab8ae3620ae894601f2eea3e358a65e3053660",
+      "git_blob_sha": "5461960331da476633434f26ea92982cdd7678e4"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "4c2c4830a36723fa3d3f0d101be3f5470d17cc7a6ce971993af6e8bf7d10a74f",
+      "git_blob_sha": "0d3afa4e561ccdc66aa1a69146b44b80ebcf421b"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "a0c9f68dbec404a37893ba3267248582d524f5ca3de46ec48510add335c5ae59",
+      "git_blob_sha": "a3c675f09aae9e1ab96a24f5a4289dd49420c1d4"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_new_nearhover.zip/part-008.bin",
+      "bytes": 291133,
+      "sha256": "26bb9aae768069b080f0cdc4ba79ae187b0b861ab89548cc95bccee16db5a4e6",
+      "git_blob_sha": "3b9cca3ed062ca597b32856fd06101e577cb9921"
+    }
+  ]
+}
