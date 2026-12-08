@@ -1,0 +1,39 @@
+{
+  "name": "TRVB_SIM01_Raw_original_boundary_zero.zip",
+  "bytes": 5795934,
+  "sha256": "4cde8d2af87c15278cd076464b0e214e6d128705b8fba577eaaf127bf05de689",
+  "git_blob_sha": "8490fb0f620f297d28eeecba52322a57e9eadabc",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_zero.zip/part-000.bin",
+      "bytes": 983040,
+      "git_blob_sha": "f2ae1249197dcc37ca9bb67b08fc8439fc08a274"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_zero.zip/part-001.bin",
+      "bytes": 983040,
+      "git_blob_sha": "98c170a0c00a095296b7fa251a155caf11f63d22"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_zero.zip/part-002.bin",
+      "bytes": 983040,
+      "git_blob_sha": "ae70cabef4c620de900179139b4f6b890b992e24"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_zero.zip/part-003.bin",
+      "bytes": 983040,
+      "git_blob_sha": "b6baa0c9cfd6c7ff8c8ebe9276fb5d30a3e091ee"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_zero.zip/part-004.bin",
+      "bytes": 983040,
+      "git_blob_sha": "4c8cd169067e384957872d1ead4362990279645c"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_zero.zip/part-005.bin",
+      "bytes": 880734,
+      "git_blob_sha": "24e36d977bf661f0caa019c71a243ca39fc07e8b"
+    }
+  ]
+}
