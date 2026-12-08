@@ -1,0 +1,51 @@
+{
+  "name": "RC_TMPC_Trajectories_1.zip",
+  "bytes": 6736723,
+  "sha256": "62fae708f151fa67bee740cb8c07e8a88c79f0de68599d2a3304910f264ddbc4",
+  "git_blob_sha": "61673e39cee6cb1a9353f387776d16a690c27907",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_1.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "64822e2205f5988850cf19bd25b736d0969a9c1b9c6eb4ec3f6f832bf2873b17",
+      "git_blob_sha": "e5f687f0d5a125f13af513703f0dd82c192f129b"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_1.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "26b02d616dba5b488ceaad7c3cbdfb5490127f4fa7dd43d3620185aca9adb4c0",
+      "git_blob_sha": "438b31174e9c07f858f3a7d99ff47738cf06af3f"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_1.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "bda0827b5cfdb64780bf78599ecfa4f9b2dd403124b67da457a1527679ed8dd5",
+      "git_blob_sha": "e62032d7bbe9c5e3d17cb4f49b2e52da9aeae122"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_1.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "8daf819000e0151b186ae05d1964aeb53d772e10a7edac101d559cca449abd41",
+      "git_blob_sha": "4c0d0ccdeb75f286451496d71250673ea06ec705"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_1.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "c38d29c3c6c2ea15dd8e9ce4d315ad64a1089988a512bc634e9875b77853b9da",
+      "git_blob_sha": "ee2c897822f6de9069e08948295a76d3cc71e02b"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_1.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "0bb46d0f4b55f6db34b8c30b2918c81dea56cd2b97c7df254467924e5991ec86",
+      "git_blob_sha": "1055ceb2884b501deae47427d90a8b3ea92c15d0"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_1.zip/part-006.bin",
+      "bytes": 838483,
+      "sha256": "b58762cf55f5ac5a4fdbb9451bf1d4d786b8a80df6257bf95e3a96a3f2cef77d",
+      "git_blob_sha": "9cde8be27d5df37d8c72a10d020b863c4fe0c905"
+    }
+  ]
+}

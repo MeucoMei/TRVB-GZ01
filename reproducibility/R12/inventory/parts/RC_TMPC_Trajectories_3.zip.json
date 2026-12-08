@@ -1,0 +1,33 @@
+{
+  "name": "RC_TMPC_Trajectories_3.zip",
+  "bytes": 3449976,
+  "sha256": "ef2f8a8c2195ca8db37794d2ab6c029148ec32cd41dc0039c2838317ab6f9fc4",
+  "git_blob_sha": "b8ac562a57db7b0dfc14b5c33871adca5fc80d36",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_3.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "c373df0cf44d8e4e7700cb36aaf9353fa89fd5d72818038307043f4281a6d1e5",
+      "git_blob_sha": "7c8a5a997f8d0cf5f22d81f74b4a9e672c3bcb1e"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_3.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "b24f6bfcbe4c063dac46d10c42225b31f0bba40a556a0ee41cf16d1d18bc9b92",
+      "git_blob_sha": "1765eff4170a24890d5294e448f44c1f3c892f81"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_3.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "89b214fd103e941641aae1b0fab4c78b875c64ec6d3187ae33688349be55bbed",
+      "git_blob_sha": "11a83c068d4b7fca5f608817c05bf75ccdb14276"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Trajectories_3.zip/part-003.bin",
+      "bytes": 500856,
+      "sha256": "b127ff17c2e0d09eae407f252953e2b3fadddb0d8b923cd4a15f5f92e53199f4",
+      "git_blob_sha": "050f9c9701cc081ecc27469af02ab6ef6e2b959d"
+    }
+  ]
+}
