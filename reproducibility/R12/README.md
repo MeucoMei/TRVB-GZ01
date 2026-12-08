@@ -1,13 +1,12 @@
 # TRVB R12 reproducibility evidence
 
-Partial synchronization of recovered research evidence; not a complete replication release.
+This directory is a partial synchronization of the recovered archive, not yet a complete replication release.
 
-- `results/`: four original mathematical results/audit JSONs, Git blob verified.
-- `studies/`: four original R12-A/B/C/D study reports, Git blob verified against their archived members.
-- `original_tables/`: five byte-identical original experimental CSVs, 814 data rows. These supersede the normalized copies for exact data analysis.
-- `extracted_tables/`: readable CSV copies, with parser normalization; retained separately.
-- `inventory/`: complete 65-asset manifest, original SHA-256 values and verified/pending remote coverage.
-- `tools/upload_trvb_r12.py`: authenticated local GitHub CLI draft-release uploader; not run remotely.
-- Existing archive checks: all 11 Boundary parts and the complete Novelty ZIP match local original Git blob hashes; 52 existing P0P1 parts also match, with 11 parts missing.
+- `original_archives/`: all four original R12-A/B/C/D ZIP study packages (SHA-256 and Git blob verified).
+- `studies/`: original study reports.
+- `results/`, `original_tables/`: previously uploaded original JSON and CSV results.
+- `extracted_tables/`: readable CSV copies; parser serialization can differ from the original bytes.
+- `inventory/`: complete 65-asset manifest, SHA-256 and per-asset remote coverage.
+- `tools/upload_trvb_r12.py`: local authenticated GitHub CLI draft-release helper.
 
-Seven of 65 original assets are verified as covered, 58 pending. Individual members of pending study archives are not counted as complete archives. Full manuscript source is excluded from this evidence directory. No experimental results were recomputed or changed.
+Current remote original-asset coverage: 11/65; 54 original payloads remain. Existing historical data and failed/undecided records are retained. No results were recomputed or changed. Full manuscript source is not published in this evidence directory.

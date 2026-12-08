@@ -1,7 +1,8 @@
 {
-  "scope": "65 original assets from recovered manifest. Existing complete Boundary and Novelty archives are byte-verified by matching every remote Git blob SHA to the corresponding original local bytes (whole-file or 1 MiB parts). P0P1's 52 existing parts are verified but 11 parts are missing. Four initial JSON files and SIM01 CSV match original local Git blob SHA. Extracted table copies and individual additional archive members are tracked separately, not counted as full archives.",
+  "scope": "65 assets in the original recovered archive inventory. Four R12-A/B/C/D original ZIP payloads restored losslessly and matched to the original SHA-256 and Git blob hashes; historical layouts and original text artifacts tracked separately. No experiments rerun; not a complete replication release.",
   "statuses": {
-    "pending_original_payload": 58,
+    "pending_original_payload": 54,
+    "original_zip_uploaded_sha256_and_git_blob_verified": 4,
     "existing_archive_all_git_blobs_match_local_original": 2,
     "original_csv_uploaded_blob_verified": 1,
     "original_json_uploaded_blob_verified_in_initial_batch": 4
@@ -190,29 +191,33 @@
       "name": "R12A_Objective_Classification_Study.zip",
       "bytes": 577964,
       "sha256": "e16cf6fc441d532b33b6969dcfe5a0a1b588f031b723f2263913b8f3351dbe9d",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/R12A_Objective_Classification_Study.zip",
+      "git_blob_sha": "366352261e5fe2dc127c3b616f8fe58647b31ff8"
     },
     {
       "name": "R12B_General_Value_Representation_Study.zip",
       "bytes": 635561,
       "sha256": "86e8f5575ceea3fbfe60fc456f184ab371f344c2f1c3e25754231a70c03daa42",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/R12B_General_Value_Representation_Study.zip",
+      "git_blob_sha": "18b4af078df3ee4fed788d9975b4af2536200ff4"
     },
     {
       "name": "R12C_Structural_Equivalence_Study.zip",
       "bytes": 711912,
       "sha256": "052da2c01faf53bcdb7be753ba3b64e933575971a91f1e6831d67db10e44ff53",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/R12C_Structural_Equivalence_Study.zip",
+      "git_blob_sha": "d764947bd213a5ed31240edfaa7e9f6976c23d9b"
     },
     {
       "name": "R12D_Positive_Performance_Stability_Study.zip",
       "bytes": 2117177,
       "sha256": "070ec1fb9fb4eb6629a2e7af76f9ed002db5c1b707d202725e8cb5a8c3f0bdb4",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/R12D_Positive_Performance_Stability_Study.zip",
+      "git_blob_sha": "e639c87eddb93f99e4fd50adbb9ecdc0e4f93722"
     },
     {
       "name": "R6_P0P1_Research.zip",
