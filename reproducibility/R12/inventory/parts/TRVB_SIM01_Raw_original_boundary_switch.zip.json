@@ -1,0 +1,51 @@
+{
+  "name": "TRVB_SIM01_Raw_original_boundary_switch.zip",
+  "bytes": 6072176,
+  "sha256": "b6960235cb13f7f03ca1c9f05278dcd9cc4db657026999d8a77ebb4c3ab6c8e4",
+  "git_blob_sha": "3bb1badc49ddf3df655af315502ab008ccca4153",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "5c3995dba51623df38c963b85903f5510516eaaef611884a6e910b512dfc326e",
+      "git_blob_sha": "4d127f90ae7d6df5b2c6e30b6628918395e1dff3"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "6adbcd19091326e1e03d1424667173fc58eb1999f56184418dc5fd23550d733b",
+      "git_blob_sha": "2c1ddce7254e1faaf563a8587ed2081b9571c1f3"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "8358784751cfec11942be29d07911d3fa932c8bec48c8efb1f597f78ac911cad",
+      "git_blob_sha": "068be4467012844f9616f388b79963a835fd0e60"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "04c0d57df295e626210aaa8ea3a9f0747227a62aeeddad527817a53ef0324931",
+      "git_blob_sha": "9a90c985c096f6ecd65ef9cb05044c8dac25810b"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "46b1412e1f752762830408bff9689250ea6e1b219631b949bdb832c1f9fefe2f",
+      "git_blob_sha": "ffe8cfc61e229a161c43d02f98b4159fca4dde19"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "43eb92840ae029d24942f7d5bcbf093e5b37a42ef1407d2d9efde533d4f4cad4",
+      "git_blob_sha": "78b8226cfaf140c1c5e5debbf5bcf19ffd9340dc"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_switch.zip/part-006.bin",
+      "bytes": 173936,
+      "sha256": "9f14250b84fffbf055e1170cace52c9b61593b09020ce98a0c6e1eb837126919",
+      "git_blob_sha": "7d22575c10951f1ab65e9ff16f019967fbf4257a"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "TRVB_SIM01_Raw_original_boundary_transfer_zero.zip",
+  "bytes": 9101467,
+  "sha256": "191d0644fe43dcb9a9e4fdd7db61d560741b49a78ee74e9dfca1afd8fad7b0f8",
+  "git_blob_sha": "50267e4f0cb3c2e0bffb6f4d7f8c8b056910deae",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "66f91b22ffdcf6c6200c3004f36465a78db5aa78b93a1b6d26e62a09ca5782f4",
+      "git_blob_sha": "228c4509cff1501fcc918bd1aff9f354a59d179d"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "376af04dcf9da160a64a957e02f9a44da1dd8fd7a9f488ebde298543a62f85c9",
+      "git_blob_sha": "0e39006c7908124fda76df658d940eb528de61c0"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "ade7f1398c610ada409871b34cfcba1dbdf4bd037cadbbfb1d230b19973e9dbc",
+      "git_blob_sha": "48de05f6bade5ffcc18715a455e4e7edb87daa1b"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "8e4ea0272a6e79d25014f8f7d1b0b24c9888bb334e20b2221ffd659adcf168da",
+      "git_blob_sha": "71fdbaff7f7db42e932d3cabd4e9c3574b015556"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "825588e59a6cf2445f84d32b988b6fb7986c846156f5d7e178f4d68679955bbe",
+      "git_blob_sha": "75eac09950028b614516dac0ccb2784e673a16f4"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "7a1258ccd29dc9a2b73933ec5b1eba8c32b440866fe5141d0b4aa6798668e2ba",
+      "git_blob_sha": "1056c57ad4c883dd072cfa50d26fc49ba230bbb2"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "247c39ab506e31b49fc40620536b92085d55f9fd1dc50d624a3068f64c7d4f59",
+      "git_blob_sha": "3f57059314528065f4ee97bce0ebecf416c96daa"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "d41803ca6bab00caef26cffd1e6585cf9562b37bce81d94e58ddfa9d5cfeba9e",
+      "git_blob_sha": "2239a68c6106ebd33118cd23632e3e92bc8529a2"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-008.bin",
+      "bytes": 983040,
+      "sha256": "8a1158d30e995011bff7cb00e3eb45fe9437da6fd15f8fec24ce738225069332",
+      "git_blob_sha": "bb546b803f0c3ee5f70bd7714c234b34629c1dd2"
+    },
+    {
+      "path": "archives/parts/TRVB_SIM01_Raw_original_boundary_transfer_zero.zip/part-009.bin",
+      "bytes": 254107,
+      "sha256": "33564bac52e109677a525c66306633af95265479ae7647aaed5b0bd3e00ea340",
+      "git_blob_sha": "529ab9c054db4bd0f09e7dc346796d4282940f19"
+    }
+  ]
+}
