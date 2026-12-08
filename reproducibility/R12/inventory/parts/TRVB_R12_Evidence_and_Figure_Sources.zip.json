@@ -1,0 +1,68 @@
+{
+  "name": "TRVB_R12_Evidence_and_Figure_Sources.zip",
+  "bytes": 9757386,
+  "sha256": "db99dc298bb3a126ec128115a8ed2f9af4b4540bd867bf9cc52a6a8835e92c9e",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "62f51a46633b992dea32661c9c4266ba1f659eecdef085320b48a5dc682b2be2",
+      "git_blob_sha": "6c168c7534139b8f0670e59b478e48d035da4309"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "2114ab46fb2f56086e3c2b2bd9a2484748f52b06813116248061efc9becaf825",
+      "git_blob_sha": "ab54aa4b6012e83d1de8a728b1194c8f0138a666"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "7282003104b7b9e0d3d4baba11e584f1f5159d12bc53797d1d6fd78de5cd3149",
+      "git_blob_sha": "41786030e3741a0016a0dd47150921d394205fa8"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "c5dd19aa3605c9264286c2c8ea9bbfcd85e2142f389bb6b8d710553a3a065791",
+      "git_blob_sha": "1d695e5ce88d4c818fe3e0edc2d7036f28185731"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "e370a33ce387b6d2f99a363579265c274e30e117fa810b3e978cfbaeb66b22fb",
+      "git_blob_sha": "3f65139ba3999ce4d7309d6c8b3acf9d1e7a00f1"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "e15ecc12c50cfd8e463755aa0fe538d3bbc12aa482e4f08c6f896f1ea9c4da40",
+      "git_blob_sha": "0aeab87821f45682b5f19db6a9bd3b8219543293"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "af8fa6d1422bb8780f0febd70e4370f5f66fc2383670b56177bbb21587a9916d",
+      "git_blob_sha": "d19d2e39e983aee6bb729598b58c78a517cf6f32"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "37a3f96d542262862ef84b36c745ffbeacb6588847ffb3788ea30a6c5150946d",
+      "git_blob_sha": "449f4108fa57ff9498cafb67c67693afd7d6786d"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-008.bin",
+      "bytes": 983040,
+      "sha256": "09390e6c9a1af93e76125aad00eedfc58f86cdd319670e9b2f25afead1778d54",
+      "git_blob_sha": "6925a9dfd1d2fe7b222109fca324df75b78d4082"
+    },
+    {
+      "path": "archives/parts/TRVB_R12_Evidence_and_Figure_Sources.zip/part-009.bin",
+      "bytes": 910026,
+      "sha256": "2b563d706186120d26fff0161391d2ae173032e033fa8d4759c0e23ac867f910",
+      "git_blob_sha": "ae41272568038edd55b6d77d0f7f1e62e758d711"
+    }
+  ]
+}
