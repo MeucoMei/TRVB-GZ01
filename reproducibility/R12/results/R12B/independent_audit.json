@@ -1,0 +1,13 @@
+{
+  "recomputed_rows": 1119,
+  "affine_reencoding_plans": 373,
+  "translation_bound_checks": 373,
+  "exact_cubic_bound": "tight: 3/4",
+  "direct_objective_moment_error": 1.0516032489249483e-12,
+  "relocation_moment_error": 2.7746693831431912e-12,
+  "nonlinear_mean_moment_error": 2.9523050670832163e-12,
+  "covariance_transport_moment_error": 7.190692485892214e-12,
+  "affine_reencoding_error": 1.0231815394945443e-12,
+  "original_Riccati_moment_error": 2.5409008230781183e-11,
+  "positive_translation_bound_violation": 0.0
+}

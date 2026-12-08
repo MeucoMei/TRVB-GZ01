@@ -1,0 +1,23 @@
+{
+  "exact_KKT_intervals": 9,
+  "exact_Bellman_endpoint_checks": 6,
+  "exact_max_d_on_unit_interval": "205758/2885705",
+  "counts": {
+    "RC_plans": 1641,
+    "original_prefix_plans": 513,
+    "kernel_plans": 165,
+    "captured_blocks": 99,
+    "positive_P_steps": 108
+  },
+  "max_residuals": {
+    "dyn": 5.551115123125783e-17,
+    "plan": 4.599117642278827e-09,
+    "physical": 9.9289465538277e-12,
+    "g_score_identity": 2.0463630789890885e-11,
+    "kernel_e": 4.645444819377105e-13,
+    "kernel_scale": 1.1102230246251565e-16,
+    "prefix_loss": 1.4210854715202004e-14,
+    "anchor_initial_state": 0.0
+  },
+  "scope": "numeric audit of stored plans; not independent interval or rigorous optimality proof for multidimensional tasks"
+}
