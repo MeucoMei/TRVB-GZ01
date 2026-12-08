@@ -1,0 +1,8 @@
+objective,neutral,nominal_exact_match_RC,first_input_exact,first_input,cells
+original,False,True,-6036921/11479210,-0.5259003886155929,3
+RC,True,True,-672069/1210490,-0.5552040909053358,5
+vertex,True,False,-18661/36170,-0.5159247995576445,5
+mean,True,False,-1/2,-0.5,2
+projection,True,False,-1/2,-0.5,1
+neutral_extension,True,True,-8251661/14665450,-0.5626599251983403,5
+biased_extension,False,True,-649111/1165310,-0.5570286018312723,5
