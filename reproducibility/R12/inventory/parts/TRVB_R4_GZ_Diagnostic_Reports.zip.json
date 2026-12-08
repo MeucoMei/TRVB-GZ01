@@ -1,0 +1,33 @@
+{
+  "name": "TRVB_R4_GZ_Diagnostic_Reports.zip",
+  "bytes": 3101431,
+  "sha256": "f864e337c1da24c91ef7bc2c849337bf63da988d293769400067c37537f0499c",
+  "git_blob_sha": "8a560e60e56d14ce2a25da405ac2301e9d31a15a",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/TRVB_R4_GZ_Diagnostic_Reports.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "6cebcb1e27263847771fcf61c0c4db287afade22cb0eab25e33d0b59c2a1d388",
+      "git_blob_sha": "81f0daa4ce76d1e9fd579a40aa85a2bd6ea59ec4"
+    },
+    {
+      "path": "archives/parts/TRVB_R4_GZ_Diagnostic_Reports.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "a07b6a340980ae24f4dbbe71b9fef6c6a31a849a6cfa3bd71a5d8d9205a543d3",
+      "git_blob_sha": "5ee81d4279345b6efe4c658b52bc76957a0bfb53"
+    },
+    {
+      "path": "archives/parts/TRVB_R4_GZ_Diagnostic_Reports.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "49f98820bc470a659554743cb99d5a6337dd8d2befba8879e9a5b2ad244c77b6",
+      "git_blob_sha": "65e0497863ec17db74cda62b360d46d11d51c483"
+    },
+    {
+      "path": "archives/parts/TRVB_R4_GZ_Diagnostic_Reports.zip/part-003.bin",
+      "bytes": 152311,
+      "sha256": "dd8f045c645dc1cb5ebece1b14bce58d1ebabd4055d2a917193879ff792e4f8e",
+      "git_blob_sha": "7763097506f7cb38846a2c6a3349830e6f6d5179"
+    }
+  ]
+}
