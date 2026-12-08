@@ -1,0 +1,38 @@
+{
+  "name": "CG01M_Same_State_Audit.zip",
+  "bytes": 4547098,
+  "sha256": "cdcb2e5f9ac621a19b66e39ad731900fcb749107d7868ee1407d516c6009c7b4",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01M_Same_State_Audit.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "d3dc72b291f36df15223a417506ea4d7a7e7725085a406bc0063e1a614560c90",
+      "git_blob_sha": "8878c6d1f955be73d5c67f39eff8f59da49739bb"
+    },
+    {
+      "path": "archives/parts/CG01M_Same_State_Audit.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "d81a45f998e04d2cfdbc6d9a741c89c7f902534f33b978d8d9508eceadd94611",
+      "git_blob_sha": "da1a7921a29b8638a43172000202a475106ad599"
+    },
+    {
+      "path": "archives/parts/CG01M_Same_State_Audit.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "2d40f42279222f27af44cca60e70203841dd037f7a14492185893a11134178c3",
+      "git_blob_sha": "c721571e28779e6a4599e0e8fdecf18d1e3388cb"
+    },
+    {
+      "path": "archives/parts/CG01M_Same_State_Audit.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "3a422dc0fb0192435ea0ffc6744a06b5997de3df110fb5c24c13060aa7a375b1",
+      "git_blob_sha": "4f5d121ef11d2676ebb65b85b552e75323d6d36a"
+    },
+    {
+      "path": "archives/parts/CG01M_Same_State_Audit.zip/part-004.bin",
+      "bytes": 614938,
+      "sha256": "dbe4a0f41f399ed70dfecdb2185af040b669c35accbba1a10c93033ade777a41",
+      "git_blob_sha": "35d99a532215166b3a035fdb42148c8e51c50edb"
+    }
+  ]
+}

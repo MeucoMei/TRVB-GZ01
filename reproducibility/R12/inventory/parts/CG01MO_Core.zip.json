@@ -1,0 +1,26 @@
+{
+  "name": "CG01MO_Core.zip",
+  "bytes": 2410285,
+  "sha256": "a8dc985cdfa86895329276c1ded5259a1eb0ab5152cd9cae920468f733d0ba6e",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01MO_Core.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "8a3c58f6c6c12ab3d1a921422b70e4bcf8d2b3301eb4b461eb08da8b31ca377e",
+      "git_blob_sha": "eb08d096445a2bb71cc4015ae0d1233714182e3a"
+    },
+    {
+      "path": "archives/parts/CG01MO_Core.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "9fcf48fcd1151ea01c3f5027838e85f3b1feb046c02fe6de1b77d76735f6d1ad",
+      "git_blob_sha": "d410c1cbc191f61aba5557e20ddc066366d2878c"
+    },
+    {
+      "path": "archives/parts/CG01MO_Core.zip/part-002.bin",
+      "bytes": 444205,
+      "sha256": "a928e7b809fe55f0267aae4ce1c4a888798197342eb3d5c6f0fb7e3dd21fe62f",
+      "git_blob_sha": "5eeda61070732200de3c5f4fb058bc316245e35c"
+    }
+  ]
+}
