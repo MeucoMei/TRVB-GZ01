@@ -1,8 +1,8 @@
 {
-  "scope": "65 assets in the original recovered archive inventory. Four R12-A/B/C/D original ZIP payloads restored losslessly and matched to the original SHA-256 and Git blob hashes; historical layouts and original text artifacts tracked separately. No experiments rerun; not a complete replication release.",
+  "scope": "Original 65-asset recovered archive inventory. Twelve complete original ZIPs restored losslessly and verified against the original SHA-256 and Git blob hashes. Historical archives and original text artifacts tracked separately. No experiments rerun.",
   "statuses": {
-    "pending_original_payload": 54,
-    "original_zip_uploaded_sha256_and_git_blob_verified": 4,
+    "pending_original_payload": 46,
+    "original_zip_uploaded_sha256_and_git_blob_verified": 12,
     "existing_archive_all_git_blobs_match_local_original": 2,
     "original_csv_uploaded_blob_verified": 1,
     "original_json_uploaded_blob_verified_in_initial_batch": 4
@@ -223,15 +223,17 @@
       "name": "R6_P0P1_Research.zip",
       "bytes": 1313641,
       "sha256": "d29d4c9b360a325466c49cae201ea904a100548f597b5e159fd4326a18d1152c",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/R6_P0P1_Research.zip",
+      "git_blob_sha": "464bbc66a6b646423efe37013a026d811a008f08"
     },
     {
       "name": "RC_TMPC_Core.zip",
       "bytes": 831509,
       "sha256": "96de664dac9382b8a91726bee8206ed0ef2e6e5dbc04e89797afab4a5637fa73",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/RC_TMPC_Core.zip",
+      "git_blob_sha": "657cc753a723d6a95d6e89b78e3f718991d16f26"
     },
     {
       "name": "RC_TMPC_G3_Frozen_Input.zip",
@@ -321,8 +323,9 @@
       "name": "TRVB_Coupled_Audit.zip",
       "bytes": 351577,
       "sha256": "80f3fe8f60c97056bde09c25d8725cc1aace9e73b4ab1dc1fb515a27dfc3656b",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_Coupled_Audit.zip",
+      "git_blob_sha": "f986dd9b4d92e7f3c1932908206979873f3a028e"
     },
     {
       "name": "TRVB_GZ01_Core.zip",
@@ -349,8 +352,9 @@
       "name": "TRVB_P0A_P0B_Research.zip",
       "bytes": 753100,
       "sha256": "6d758adebfa523f33939eb9572f2d73ed545deb8af0eafa5d601354d599ece99",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_P0A_P0B_Research.zip",
+      "git_blob_sha": "2fd2d04182aa67ddc299ce27fb5a0ddc75c9d07b"
     },
     {
       "name": "TRVB_P0P1_Reproducible_Study.zip",
@@ -363,8 +367,9 @@
       "name": "TRVB_P0P1_Research_and_Reproduction.zip",
       "bytes": 1563106,
       "sha256": "fe7bed8aa4dc7ee61c192b44e48481174eb1dc48db381af5d490dcb574751266",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_P0P1_Research_and_Reproduction.zip",
+      "git_blob_sha": "763f00509e156b43ea6c4e7bf5aa3c787c61c394"
     },
     {
       "name": "TRVB_P0_Novelty_Audit.zip",
@@ -398,8 +403,9 @@
       "name": "TRVB_P1_Theory_Audit.zip",
       "bytes": 2094240,
       "sha256": "d5350f32b972e98a8e37da43fc5e270f3376c2a77aeea5e0c7de2fdb78ba03db",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_P1_Theory_Audit.zip",
+      "git_blob_sha": "309d5f43e13c10b64e75be027be1c0907b6dd50d"
     },
     {
       "name": "TRVB_R4_GZ_Diagnostic_Reports.zip",
@@ -412,8 +418,9 @@
       "name": "TRVB_SIM01_Core_and_Report.zip",
       "bytes": 1586471,
       "sha256": "f11cbd37d796ca57c33bb25b06374db8c8aa30d50d930ee82851e4682f17661c",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_SIM01_Core_and_Report.zip",
+      "git_blob_sha": "b5a20f2049130ca21edf3d4ce52d672054f42933"
     },
     {
       "name": "TRVB_SIM01_Raw_archived_nonlinear.zip",
@@ -475,8 +482,9 @@
       "name": "TRVB_Vector_Figures_TikZ_Python.zip",
       "bytes": 1642913,
       "sha256": "e0301c2d71742607f874e77d67bd66a185e89a7890e5ed341fc5b871c1820e65",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_zip_uploaded_sha256_and_git_blob_verified",
+      "repository_path": "reproducibility/R12/original_archives/TRVB_Vector_Figures_TikZ_Python.zip",
+      "git_blob_sha": "d37bd6111b428a4d4655a8d4aef23df59713e2e9"
     },
     {
       "name": "TRVB_R12_Evidence_and_Figure_Sources.zip",
