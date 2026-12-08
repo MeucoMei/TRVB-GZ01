@@ -1,11 +1,13 @@
 # TRVB R12 reproducibility evidence
 
-Partial synchronization of the recovered archive. This is not yet a complete replication release.
+Partial synchronization of recovered research evidence; not a complete replication release.
 
-- `results/`: four original JSON artifacts from the initial commit, with verified blob hashes.
-- `inventory/`: full 65-asset inventory, SHA-256 manifest and per-asset remote coverage.
-- `extracted_tables/`: five readable CSV copies (814 data rows); parser serialization differs from original bytes, so these are not original payloads.
-- `tools/upload_trvb_r12.py`: local GitHub CLI helper for an authenticated draft release; not executed here.
-- Existing `archives/`: two study archives match the recorded SHA-256 and remote layout/size; fresh byte-level reassembly was not performed. A third archive, `TRVB_P0P1_Reproducible_Study.zip`, has only 52 of the expected 63 parts, with 10,775,988 bytes missing. It is incomplete and remains pending.
+- `results/`: four original mathematical results/audit JSONs, Git blob verified.
+- `studies/`: four original R12-A/B/C/D study reports, Git blob verified against their archived members.
+- `original_tables/`: five byte-identical original experimental CSVs, 814 data rows. These supersede the normalized copies for exact data analysis.
+- `extracted_tables/`: readable CSV copies, with parser normalization; retained separately.
+- `inventory/`: complete 65-asset manifest, original SHA-256 values and verified/pending remote coverage.
+- `tools/upload_trvb_r12.py`: authenticated local GitHub CLI draft-release uploader; not run remotely.
+- Existing archive checks: all 11 Boundary parts and the complete Novelty ZIP match local original Git blob hashes; 52 existing P0P1 parts also match, with 11 parts missing.
 
-Of the 65 original assets, four original JSON files were uploaded and two historical archive layouts qualify; 59 original assets remain pending, including the incomplete archive. The remaining original binary archive payloads require a separate binary-capable transfer. The manuscript source is not published in this evidence directory. No experimental results have been recomputed or changed.
+Seven of 65 original assets are verified as covered, 58 pending. Individual members of pending study archives are not counted as complete archives. Full manuscript source is excluded from this evidence directory. No experimental results were recomputed or changed.

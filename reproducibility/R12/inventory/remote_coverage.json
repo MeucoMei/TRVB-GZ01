@@ -1,8 +1,9 @@
 {
-  "scope": "65 assets from recovered manifest; existing archive matches compare recorded SHA-256 and remote part layout/size, not freshly reassembled bytes; initial JSON blob hashes verified in first batch; readable CSV copies do not count as original payloads.",
+  "scope": "65 original assets from recovered manifest. Existing complete Boundary and Novelty archives are byte-verified by matching every remote Git blob SHA to the corresponding original local bytes (whole-file or 1 MiB parts). P0P1's 52 existing parts are verified but 11 parts are missing. Four initial JSON files and SIM01 CSV match original local Git blob SHA. Extracted table copies and individual additional archive members are tracked separately, not counted as full archives.",
   "statuses": {
-    "pending_original_payload": 59,
-    "existing_archive_layout_and_recorded_sha_match": 2,
+    "pending_original_payload": 58,
+    "existing_archive_all_git_blobs_match_local_original": 2,
+    "original_csv_uploaded_blob_verified": 1,
     "original_json_uploaded_blob_verified_in_initial_batch": 4
   },
   "existing_archive_checks": [
@@ -14,7 +15,10 @@
       "matching_manifest": true,
       "contiguous": true,
       "qualified": true,
-      "location": "archives/parts/TRVB_Boundary_ClosedLoop_Study.zip"
+      "location": "archives/parts/TRVB_Boundary_ClosedLoop_Study.zip",
+      "git_blob_matches": 11,
+      "expected_blob_count": 11,
+      "missing_parts": []
     },
     {
       "name": "TRVB_P0P1_Reproducible_Study.zip",
@@ -24,7 +28,22 @@
       "matching_manifest": true,
       "contiguous": true,
       "qualified": false,
-      "location": "archives/parts/TRVB_P0P1_Reproducible_Study.zip"
+      "location": "archives/parts/TRVB_P0P1_Reproducible_Study.zip",
+      "git_blob_matches": 52,
+      "expected_blob_count": 63,
+      "missing_parts": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
     },
     {
       "name": "TRVB_P0_Novelty_Audit.zip",
@@ -34,7 +53,10 @@
       "matching_manifest": true,
       "contiguous": true,
       "qualified": true,
-      "location": "archives/TRVB_P0_Novelty_Audit.zip"
+      "location": "archives/TRVB_P0_Novelty_Audit.zip",
+      "git_blob_matches": 1,
+      "expected_blob_count": 1,
+      "missing_parts": []
     }
   ],
   "assets": [
@@ -287,7 +309,7 @@
       "name": "TRVB_Boundary_ClosedLoop_Study.zip",
       "bytes": 11077655,
       "sha256": "d6d6aa6f89fbe8499828c173ee822060f724110d0cad572e9e560835ab38941d",
-      "status": "existing_archive_layout_and_recorded_sha_match",
+      "status": "existing_archive_all_git_blobs_match_local_original",
       "repository_path": "archives/parts/TRVB_Boundary_ClosedLoop_Study.zip"
     },
     {
@@ -343,7 +365,7 @@
       "name": "TRVB_P0_Novelty_Audit.zip",
       "bytes": 379496,
       "sha256": "b05ad4e2dd29a288ba9edb80a0d26fa09dee00ed3b83003751a9336ab253eb9d",
-      "status": "existing_archive_layout_and_recorded_sha_match",
+      "status": "existing_archive_all_git_blobs_match_local_original",
       "repository_path": "archives/TRVB_P0_Novelty_Audit.zip"
     },
     {
@@ -462,8 +484,8 @@
       "name": "TRVB_SIM01_Episode_Results.csv",
       "bytes": 122072,
       "sha256": "c984f0a9a8d79d7047ce4c1e64c3f8c5f9ba55d38e9dafeb17140a439132bfa9",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_csv_uploaded_blob_verified",
+      "repository_path": "reproducibility/R12/original_tables/SIM01/TRVB_SIM01_Episode_Results.csv"
     },
     {
       "name": "audit.json",
@@ -492,6 +514,53 @@
       "sha256": "1c9740062116762fcc7c839a761ab606415706f3042525049578f1fa01901b55",
       "status": "original_json_uploaded_blob_verified_in_initial_batch",
       "repository_path": "reproducibility/R12/results/R12D/scalar_exact.json"
+    }
+  ],
+  "additional_verified_archive_members": [
+    {
+      "path": "reproducibility/R12/original_tables/R12A/classification.csv",
+      "bytes": 445,
+      "git_blob_sha": "373d55bf8b5eda9f56683bd11a8c5e69e5a39448"
+    },
+    {
+      "path": "reproducibility/R12/original_tables/R12A/nominal_slice_audit.csv",
+      "bytes": 31799,
+      "git_blob_sha": "0c17019dcecd581359e0902c064f9bad497ae858"
+    },
+    {
+      "path": "reproducibility/R12/original_tables/R12C/frozen_results.csv",
+      "bytes": 133193,
+      "git_blob_sha": "2902a46424b5ddc3c99d1e6fc070d8e1e31c218e"
+    },
+    {
+      "path": "reproducibility/R12/original_tables/R12D/rr_task_results.csv",
+      "bytes": 2710,
+      "git_blob_sha": "aedd3f13994e60e8c732b5d2701fdc784248b235"
+    },
+    {
+      "path": "reproducibility/R12/original_tables/SIM01/TRVB_SIM01_Episode_Results.csv",
+      "bytes": 122072,
+      "git_blob_sha": "764b120286cd3f74986fa142f0746a40a546480b"
+    },
+    {
+      "path": "reproducibility/R12/studies/R12A/README_CN.md",
+      "bytes": 13283,
+      "git_blob_sha": "5992d1bdc37a681417a4d1a287f4235c8c3fb3de"
+    },
+    {
+      "path": "reproducibility/R12/studies/R12B/README_CN.md",
+      "bytes": 14381,
+      "git_blob_sha": "fd206b0916c5b43baff4a3aa5f8bfdbcac01da3c"
+    },
+    {
+      "path": "reproducibility/R12/studies/R12C/README_CN.md",
+      "bytes": 9089,
+      "git_blob_sha": "c46b67804ca0f7de285249947bff40f2ef6b370b"
+    },
+    {
+      "path": "reproducibility/R12/studies/R12D/README_CN.md",
+      "bytes": 13511,
+      "git_blob_sha": "4c2b43d6123e156be1fdcf2a89970c1c8eac3d50"
     }
   ]
 }
