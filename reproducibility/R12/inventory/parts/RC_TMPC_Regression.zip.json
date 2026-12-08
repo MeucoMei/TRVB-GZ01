@@ -1,0 +1,38 @@
+{
+  "name": "RC_TMPC_Regression.zip",
+  "bytes": 4405473,
+  "sha256": "0ab291d920611c1936873ff7f89cee18417f190834571cb22c3886ee12706049",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_Regression.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "8286445d3a5b77f327d8729eba3cfc3683f637fcea2a879a5e90048ede3d1814",
+      "git_blob_sha": "02458c0db1e82f8e62b865f88b12cc96d526efd1"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Regression.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "316151221de6541c92849dbec1116012dcf67a9a3344391fdfd63937ec70796d",
+      "git_blob_sha": "10c22c55ae8d24c9848aaa1b7d8b0927e73e08d2"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Regression.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "75e40550d7b1e3d2bc1c9db3bb4917d2f1948db3e2925ab8864bf6431fc425bb",
+      "git_blob_sha": "b470c5fb81c898c7c1daee3d37c94bc9386d2edc"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Regression.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "44ffa58e85aa042418c6d5b48e307f82dd57401326831de2537fe4abd078a3ee",
+      "git_blob_sha": "c38b2ebb4de4f31b42c9cd893d3a7c733c0de51b"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Regression.zip/part-004.bin",
+      "bytes": 473313,
+      "sha256": "cdae129a926c1f1ad80dfb9f74c40ddd96e7fd6543d897e3a0ab03fbc6d8a4ea",
+      "git_blob_sha": "63bfa42ca6e07d82a1eaa88a30ea92842f9e489d"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "RC_TMPC_Nonlinear_Regression_Audit.zip",
+  "bytes": 3594865,
+  "sha256": "443b0e85c24f46c808c8d906b7ff23ea82853f16cf5205b475578ab5abd1183e",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_Nonlinear_Regression_Audit.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "ab95971a440794e9ffa94abaff19c85b4b7ab6ed89c0748174cbc890c7ea1b07",
+      "git_blob_sha": "7d058db5673ac4d4026128d82ee5248cc8ab510d"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Nonlinear_Regression_Audit.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "69bc7d82797bb9c6781f139c67091d25264db3b50ced917390f467c7aeeb2e05",
+      "git_blob_sha": "9d79a3756cf0ce596a0e7aff239b2b0f99b015bd"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Nonlinear_Regression_Audit.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "54dd375ca0002a6adf1a9be2775d87a26ef9b817de4dc13710c1b58781cc332e",
+      "git_blob_sha": "e36f5eda159311052757eef13f8b2014bcc26703"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Nonlinear_Regression_Audit.zip/part-003.bin",
+      "bytes": 645745,
+      "sha256": "45295634b37d026d9934999e86edd9c44818418f05129d6989da1f45fc5415c1",
+      "git_blob_sha": "97389481a6696784f0cc9fe85f07a7d02cf15eb4"
+    }
+  ]
+}

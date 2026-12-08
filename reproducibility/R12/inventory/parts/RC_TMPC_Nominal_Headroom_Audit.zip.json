@@ -1,0 +1,32 @@
+{
+  "name": "RC_TMPC_Nominal_Headroom_Audit.zip",
+  "bytes": 3145405,
+  "sha256": "f43a1747849c926a3e81bf9f08df5c441619c90c5e131a9af22af23cebcbfd4b",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/RC_TMPC_Nominal_Headroom_Audit.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "68ffd6e42912087b1af8831ed0d9906bc72df5ce98d525e888361841867de988",
+      "git_blob_sha": "642ce4bbf8e8a18dc617e71cd68729782a503807"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Nominal_Headroom_Audit.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "9a22ba8462d9fbf9b424c8cb7400921c6fb3147ba5ece2625052c4a59038d656",
+      "git_blob_sha": "226172f57786554d1a48a88cded04a59775d9f02"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Nominal_Headroom_Audit.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "3aaaac12a71e88084bfe558363f595247cd1680f57659926411f4164275c9085",
+      "git_blob_sha": "16dde5d7b116afd9abdfc71f84241c75ae4a2a02"
+    },
+    {
+      "path": "archives/parts/RC_TMPC_Nominal_Headroom_Audit.zip/part-003.bin",
+      "bytes": 196285,
+      "sha256": "203e98575043223a069fd80c18802cc043eddcc61ef149d04762852033d46c08",
+      "git_blob_sha": "a93a959db05ae8a48b2cd1890b4d9f2999857d80"
+    }
+  ]
+}
