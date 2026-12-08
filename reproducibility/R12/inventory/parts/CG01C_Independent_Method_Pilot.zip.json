@@ -1,0 +1,218 @@
+{
+  "name": "CG01C_Independent_Method_Pilot.zip",
+  "bytes": 34065017,
+  "sha256": "54a109fe32e303bce4961080692fa519b9eb53144cb7989a55a47ccfedbbb781",
+  "encoding": "raw binary, concatenate parts in ascending order",
+  "parts": [
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-000.bin",
+      "bytes": 983040,
+      "sha256": "73be9041149b2ee3b43b81886e51e1f199724296f8c50cd84ccb0ef19c40454b",
+      "git_blob_sha": "ff8cdbf6fc030d118756a0bde8ca5ea9dc36f2f0"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-001.bin",
+      "bytes": 983040,
+      "sha256": "bb78950207be58d2ef77e78ed5622c99600e487006edd478065fb81a9b441f89",
+      "git_blob_sha": "9d8e9ea8e5e34c627ab97aa958797c5eeca60ef6"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-002.bin",
+      "bytes": 983040,
+      "sha256": "324a309c7239269efff0d6114c67b16794d1b32b6de096c52aec64f1cb4ee9af",
+      "git_blob_sha": "fe1f7103a571151e32bbb1fba6c391b67e429925"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-003.bin",
+      "bytes": 983040,
+      "sha256": "c4343fc18ff75839e896e35a9cbbefef7be15c92d38d94cca914b55e2c75f510",
+      "git_blob_sha": "03e0e415b20c91fed93e37c4b7b1691912faf513"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-004.bin",
+      "bytes": 983040,
+      "sha256": "62e72f89a124fd2680dacef57dc32e465706c9f50e5294cd9da1b46ea63fd2d8",
+      "git_blob_sha": "aa6e55232b30131eb3b4fa635fab73e9c3f73d8c"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-005.bin",
+      "bytes": 983040,
+      "sha256": "3451dbdd6d4685c80ef73b370ea1394dce0db326795cb28e3163cf9ea2363d7b",
+      "git_blob_sha": "ff8f84fbba42a2f7a7c7f76452ed9e16adfbe655"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-006.bin",
+      "bytes": 983040,
+      "sha256": "412762b5900fab4ebd066c49d88b7da3f3ac0c784f228e071027dafe8af2e139",
+      "git_blob_sha": "ed8fdea7ede47f7ca7f88dc545248c76bb13b9f2"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-007.bin",
+      "bytes": 983040,
+      "sha256": "c4f3429967539ffb640a9e1b31aeb28f353a09320b0aeb579b182981019a4ba2",
+      "git_blob_sha": "c75b3632339c473f9a67efa35d675485b3062c12"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-008.bin",
+      "bytes": 983040,
+      "sha256": "2a97ba3d82749bb4d06fca9213bd510386679419d356ce6a3b2ca24f3b6871e0",
+      "git_blob_sha": "770494e08b6a8821eb3f3ed706491bece2c711d0"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-009.bin",
+      "bytes": 983040,
+      "sha256": "334d2d8ba6ab7a8ed026f4caf658eca39e3fe77f7eb81dc1989b23503ce5a525",
+      "git_blob_sha": "22def70bf0f4c76c52d1659edeef4497bf778931"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-010.bin",
+      "bytes": 983040,
+      "sha256": "bcdc08add5eb63ced519c95b978fe467b49dfdd338fdcf4b89201877487820e1",
+      "git_blob_sha": "17443d7f988a6c9a2ab7c36226b6ddc36f0109e4"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-011.bin",
+      "bytes": 983040,
+      "sha256": "e0d722b542b2e5c04057b96f060204945d25388834a288069bf6134fc075cd32",
+      "git_blob_sha": "4bd12aa67f2267cf5a9891c8200876175144d004"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-012.bin",
+      "bytes": 983040,
+      "sha256": "b0b33b29078bc8699fa09a86b3bdfd5c116a33d6003af5dc52d64f443f72836e",
+      "git_blob_sha": "3428903dba0ce7cd7c4fd3d261ea21ce4a1eefbe"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-013.bin",
+      "bytes": 983040,
+      "sha256": "d62732f2cd5efc220c36aa8bdf5f6bdc4a31d14ebb5bcb3068cf41d53caa370f",
+      "git_blob_sha": "387363cefeef87a528d5fb51cae982e9aeef95e8"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-014.bin",
+      "bytes": 983040,
+      "sha256": "859e199a226a8ee425f148ca2aca367585ac3ff4f2a35d8aebe8ba3c3fc980de",
+      "git_blob_sha": "abdb5aea46762055870d5e203ef1cbff7b70a723"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-015.bin",
+      "bytes": 983040,
+      "sha256": "93f88149f5de5bfa6e389d2cbbe6f7a78e6e00baf9023a2bf87e735ff074e63b",
+      "git_blob_sha": "15f2579e467b8c3ec62f9adb78f49080ecbc3b19"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-016.bin",
+      "bytes": 983040,
+      "sha256": "0c179c79fc070cb717b6c20ef0338ba3ee69287f33bb58a9726625606b3bebca",
+      "git_blob_sha": "73cc9e1dfe885730195c1dd6829817907add461b"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-017.bin",
+      "bytes": 983040,
+      "sha256": "3f0d0f74836ddb782ba58dad2cc968980533ae60e1a155a24c1a8498ef9c3291",
+      "git_blob_sha": "b257f0fa2006b7b97a4fd2beb61986b4bb509da9"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-018.bin",
+      "bytes": 983040,
+      "sha256": "3221a50333d1d37df2cf9080366ffb1e2c6e11a4a30358e526c8ced308c70807",
+      "git_blob_sha": "0693c4762aa1e0a1b3de9509aad614692fa825c1"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-019.bin",
+      "bytes": 983040,
+      "sha256": "1d920927b9130a53d86ee0378d4bfafc4cdbe2db44f9d855149f022db7ee4673",
+      "git_blob_sha": "7aaadb51b7ea18081d344fd1f048400734957951"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-020.bin",
+      "bytes": 983040,
+      "sha256": "29b9061fa8b09f5ef5dd2c6c2f510c618bab8f2844561c7c49629674cb353deb",
+      "git_blob_sha": "ebdfa91013cf376ae06ffd22a189822962df0896"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-021.bin",
+      "bytes": 983040,
+      "sha256": "37862aa8a889c68d63ac7633d91ab6156681975cd54b944a49f457c9f4644ac0",
+      "git_blob_sha": "8814cad097de6105743d8a3df63c297471a30626"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-022.bin",
+      "bytes": 983040,
+      "sha256": "ab2bc5abbc34442022baa4f60fc508b7e69c47f902b2ff2993ed9f51c8ac3b70",
+      "git_blob_sha": "e6bbbb5f21adf2c35a683743ae66c79bb93c4c68"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-023.bin",
+      "bytes": 983040,
+      "sha256": "eea37bc2c3117fe54cd3a1ddbaada293b1ec4e8d47917c20f485893a5b006a77",
+      "git_blob_sha": "0f14140678703e8f2e94252b3a20db12b7220315"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-024.bin",
+      "bytes": 983040,
+      "sha256": "cc14e093639547ca9c9b32e0cf384e22b26964f458cb461e9ad48c15fcaf4c20",
+      "git_blob_sha": "90a413291a450323cb9c5ac384b7fbef672ecf4f"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-025.bin",
+      "bytes": 983040,
+      "sha256": "229b443bc8de85a21489d0644b64e5f875b0082e2acaf5f75090e9b339a9472a",
+      "git_blob_sha": "84c6825563e3ca2d30804a698ac7dd820f51538d"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-026.bin",
+      "bytes": 983040,
+      "sha256": "420956dfaf27b796fec75892b66617f9eb76a5c19f823890ce5417e73460fb32",
+      "git_blob_sha": "d22a8bebab5b10c7218a8f3926dbbdc84ebd9710"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-027.bin",
+      "bytes": 983040,
+      "sha256": "127c37d664117772a608804f63d4b540609daa6c67b307b0598700545d4a221f",
+      "git_blob_sha": "5aa3227a2bd10f47d6a74c4fbdc6233d82acff65"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-028.bin",
+      "bytes": 983040,
+      "sha256": "fcc3586d8868ca01a6457a2e23bc176cf4dde1796b910f6f54aa5b3bdb8fc128",
+      "git_blob_sha": "3e6eb1e1e2509b24d1b09f10556a5dbdfff24ecb"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-029.bin",
+      "bytes": 983040,
+      "sha256": "a3e787ebcc6ebfa938491bb5966bad47f3f04ae0a4904ceab0a348225c2eff47",
+      "git_blob_sha": "a3686d833c1bc2e2176926e09a3fb768fdf74504"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-030.bin",
+      "bytes": 983040,
+      "sha256": "2978a2641196a829f70c2e1081d9e07268d8359302459a68d13b1ea97ae67c49",
+      "git_blob_sha": "74a68834093cce49af0f0bd46f8ece6ce4e58345"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-031.bin",
+      "bytes": 983040,
+      "sha256": "23389a5f3142147e2b23618c60f69a6dff7c919946994da6a7019bb7035f4e18",
+      "git_blob_sha": "cc9d69b6a81cc13685c0b6259edb42b6a589ebfc"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-032.bin",
+      "bytes": 983040,
+      "sha256": "099871915995690aec58e07b817f44825f7c1fe195cb2c6f5042e96bcc8af880",
+      "git_blob_sha": "dad316b2bbddc10789cc96c574d940b4de4a615e"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-033.bin",
+      "bytes": 983040,
+      "sha256": "660860dd06ff665f2abc11a3e151a7bc463b0196c5a657d5cf11d7927e4ae127",
+      "git_blob_sha": "6497ce4cc7a60dcd3dc0f64bbd599c1dfce328eb"
+    },
+    {
+      "path": "archives/parts/CG01C_Independent_Method_Pilot.zip/part-034.bin",
+      "bytes": 641657,
+      "sha256": "fb5bbda940f7457690ed8e166263abce8cf17832b39d4ed30f175d7d5818935a",
+      "git_blob_sha": "fe46b01fc94ec4ea1ddf6efe6489420d6e1beb2a"
+    }
+  ]
+}
