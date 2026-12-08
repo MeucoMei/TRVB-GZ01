@@ -1,3 +1,3 @@
-# R12 synchronization status
+# Synchronization status
 
-The inventory and SHA-256 manifest describe the recovered local archive set, not files already present on GitHub. The four exact JSON artifacts in `../results/` were synchronized in the initial commit. The archive payloads (ZIP files, raw trajectories, source packages) remain pending. The upload helper is intended for an authenticated local GitHub CLI session and creates a draft release; it has not run here. Original archive bytes must be retained and verified against the manifest. No new experimental results have been generated.
+Original archive inventory: 65 assets, 1059689795 bytes. Four original JSON files were uploaded in the initial batch. Three historical archives match the R12 manifest and remote layout/size; their raw bytes were not freshly reassembled. Five extracted CSV copies were uploaded separately and do not count as originals. See `remote_coverage.json` for per-asset status. The remaining original payloads are pending. The upload helper is intended for a local authenticated GitHub CLI session.
