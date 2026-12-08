@@ -1,8 +1,8 @@
 {
   "scope": "65 recovered original asset names; direct ZIP and split ZIP records match original SHA-256 inventory and verified Git blob hashes. CG01G and RC-TMPC G3 are byte-identical; both original names are recoverable using the same Git objects. Historical files and original JSON/CSV retained. No experiments rerun.",
   "statuses": {
-    "pending_original_payload": 6,
-    "original_split_zip_sha256_and_all_git_blobs_verified": 34,
+    "pending_original_payload": 5,
+    "original_split_zip_sha256_and_all_git_blobs_verified": 35,
     "byte_identical_original_name_restored_from_verified_blobs": 1,
     "original_zip_uploaded_sha256_and_git_blob_verified": 16,
     "existing_archive_all_git_blobs_match_local_original": 3,
@@ -72,8 +72,11 @@
       "name": "CG01C_Independent_Method_Pilot.zip",
       "bytes": 34065017,
       "sha256": "54a109fe32e303bce4961080692fa519b9eb53144cb7989a55a47ccfedbbb781",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01C_Independent_Method_Pilot.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01C_Independent_Method_Pilot.zip.json",
+      "part_count": 35,
+      "git_blob_matches": 35
     },
     {
       "name": "CG01D_Reproducible_Study.zip",
@@ -678,11 +681,11 @@
   ],
   "summary": {
     "total_assets": 65,
-    "verified_assets": 59,
-    "pending_assets": 6,
-    "verified_original_bytes_by_name": 403673192,
-    "pending_original_bytes_by_name": 656016603,
-    "verified_payload_commit": "f19606db8afd09de185871aba9bbfae1e5240c6d",
+    "verified_assets": 60,
+    "pending_assets": 5,
+    "verified_original_bytes_by_name": 437738209,
+    "pending_original_bytes_by_name": 621951586,
+    "verified_payload_commit": "455751f70fe99e7000fa2b06fcf25c646d63b79f",
     "verification_note": "Git tree entries were checked against local-derived Git blob hashes and byte counts; no full remote-clone restoration run in this session. Byte totals count archive names, including identical-source aliases."
   }
 }
