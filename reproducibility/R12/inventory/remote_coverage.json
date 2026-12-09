@@ -1,8 +1,8 @@
 {
   "scope": "65 recovered original asset names; direct ZIP and split ZIP records match original SHA-256 inventory and verified Git blob hashes. CG01G and RC-TMPC G3 are byte-identical; both original names are recoverable using the same Git objects. Historical files and original JSON/CSV retained. No experiments rerun.",
   "statuses": {
-    "pending_original_payload": 5,
-    "original_split_zip_sha256_and_all_git_blobs_verified": 35,
+    "pending_original_payload": 4,
+    "original_split_zip_sha256_and_all_git_blobs_verified": 36,
     "byte_identical_original_name_restored_from_verified_blobs": 1,
     "original_zip_uploaded_sha256_and_git_blob_verified": 16,
     "existing_archive_all_git_blobs_match_local_original": 3,
@@ -96,8 +96,13 @@
       "name": "CG01F_Mechanism_Pilot.zip",
       "bytes": 35847426,
       "sha256": "8106f458202d5ae6278bca2bfa8cc6c9e0f34cb93d0ffa9f514aef7eaad815e1",
-      "status": "pending_original_payload",
-      "repository_path": null
+      "status": "original_split_zip_sha256_and_all_git_blobs_verified",
+      "repository_path": "archives/parts/CG01F_Mechanism_Pilot.zip",
+      "part_manifest": "reproducibility/R12/inventory/parts/CG01F_Mechanism_Pilot.zip.json",
+      "part_count": 37,
+      "git_blob_matches": 37,
+      "verification": "remote_readback_all_part_sha256_and_reassembled_zip_sha256_pass",
+      "verified_payload_commit": "bea61b1dc4ddfbebcbf60f1cb19cc4814b30dab5"
     },
     {
       "name": "CG01G_R3_Reproducible_Study.zip",
@@ -681,11 +686,11 @@
   ],
   "summary": {
     "total_assets": 65,
-    "verified_assets": 60,
-    "pending_assets": 5,
-    "verified_original_bytes_by_name": 437738209,
-    "pending_original_bytes_by_name": 621951586,
-    "verified_payload_commit": "455751f70fe99e7000fa2b06fcf25c646d63b79f",
-    "verification_note": "Git tree entries were checked against local-derived Git blob hashes and byte counts; no full remote-clone restoration run in this session. Byte totals count archive names, including identical-source aliases."
+    "verified_assets": 61,
+    "pending_assets": 4,
+    "verified_original_bytes_by_name": 473585635,
+    "pending_original_bytes_by_name": 586104160,
+    "verified_payload_commit": "bea61b1dc4ddfbebcbf60f1cb19cc4814b30dab5",
+    "verification_note": "Prior assets were checked against local-derived Git blob hashes and byte counts; CG01F was independently fetched from the fixed payload commit, with every part SHA-256 and the concatenated original ZIP SHA-256 verified. No experiments rerun. Byte totals count original names, including identical-source aliases."
   }
 }
